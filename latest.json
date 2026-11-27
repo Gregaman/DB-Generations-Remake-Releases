@@ -1,24 +1,24 @@
 {
- "version": "v0.5.0",
- "notes": "## What's new\n\n**Combat**\n- Beam struggles: two beams meeting head-on now lock together. Keep holding to push; power and remaining Energy decide who wins, and letting go loses the struggle.\n- Limbs break much more slowly (the old speed now takes a maxed Bone Breaker trait).\n- With Lethal off, limbs can still be broken but can no longer be removed.\n- Limbs heal on their own far more slowly; Rejuvenation tanks heal them faster than before.\n- Falling unconscious now ends Super Saiyan and other transformations.\n- The Recovery trait has been toned down.\n\n**Gravity**\n- Your body builds a tolerance to gravity through weight training and time spent in heavier gravity.\n- Gravity far beyond what you're used to pins you in place, and much more knocks you unconscious (it won't kill you).\n\n**Vehicles**\n- Space Pods are now flown by hand like ships: hover over a planet, land anywhere, or head into Space and steer to a planet. They run on Fuel.\n- Ships and pods fly faster, and in the air they only bump into other flying craft and flying players.\n\n**Social**\n- Teach a skill you know well to another player from the Skills tab (they choose whether to accept).\n- New \"Long post\" box for long dialogue and emotes; the chat limit is much higher.\n\n**World**\n- Doors can now be broken.\n- Meditate in a bed to rest (the old bed option caused visual bugs).\n- Rejuvenation tanks now show you sitting inside them.\n- Mastered Super Saiyan has a softer gold.\n- Namek has its own music, and a welcome track plays once when you first load in.\n\nPlayers: run **DBGenerations_Launcher** to install or update. Server hosts: grab a Server zip.\n",
+ "version": "v0.6.0",
+ "notes": "## What's new\n\n**Injuries**\n- Broken limbs now take weeks to heal on their own. Bandages cut that to a few days, a Rejuvenation tank to a few hours (and it regrows lost limbs over a couple of days), and a Senzu Bean heals them instantly.\n- Children and babies now sit properly inside Rejuvenation tanks.\n\n**Gravity**\n- Your body really does get used to heavier gravity now, especially while training, so stepping up a Gravity Machine bit by bit is worth it.\n- An active Gravity Machine's field glows red.\n- Gravity Machines can knock you out, and switch themselves off once everyone in their field is unconscious.\n\n**Technology**\n- Space Pods, Ships, Rejuvenation Tanks, Gravity Machines and Turrets are far too heavy to carry: they're built on the spot you're standing on, and only a Capsule can pack them up.\n- Capsules click, then burst into a cloud of smoke as what's inside appears. Packing something up clicks too.\n- Everyone nearby can hear scouters.\n\n**Items**\n- Drop a whole stack or a chosen number of items at once.\n\n**Namek**\n- Green water, blue grass and Ajisa trees.\n- Namek now plays its own music.\n",
  "downloads": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-   "size": 66392063
+   "size": 66452230
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-   "size": 56806521
+   "size": 56866688
   }
  },
  "servers": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-   "size": 63879688
+   "size": 63901327
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-   "size": 54221462
+   "size": 54243101
   }
  }
 }
