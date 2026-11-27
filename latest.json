@@ -1,24 +1,24 @@
 {
- "version": "v0.7.0",
- "notes": "## What's new\n\n**Interface**\n- The inventory is easier to read: each item shows its icon, name, a short description and its buttons.\n- Sell or drop a chosen number of an item, not just one or all.\n- Volume sliders (overall, music, sound effects) in the Esc menu, and the menu now sits on top of the chat box.\n- Your age shows in years and months.\n\n**Talking**\n- Chat channels are now Say, Whisper and Shout. You have to be able to see someone to hear them speak or see what they do; through a wall you only hear muffled voices. Whispers only carry to those right beside you, and shouts carry through walls (but strangers out of sight won't know who it was).\n- Speech bubbles appear over people as they talk, whisper, shout or act.\n\n**The Hyperbolic Time Chamber**\n- A year passes inside for every day outside: you train and age a year in a day.\n- The door is locked; the Earth Guardian holds its key and can open it for others for a short while.\n- After visiting, as much time must pass outside as passed for you inside before you can go back in.\n- Stay more than a year and a month and the door seals from within. Only Kai Kai can get anyone in or out, and those trapped keep aging...\n\n**Life and death**\n- Your body's age and your age by the calendar are tracked separately; your body stops aging while you're dead.\n- The dead leave a body behind; explosions leave a bloody mess, and a much stronger beam leaves nothing at all.\n- Losing a limb leaves blood on the ground.\n- Dragon Balls can bring back dead players even if they aren't online.\n\n**Combat**\n- Beams take far more power to thicken.\n- Fire a beam beside someone already firing one the same way and you can add yours to it: more power, mixed colours.\n- Auras only show on fighters with real power behind them.\n- Sense Ki reaches much further for big energies (anything under 1% of you can't be felt from afar), and scouters pick up power levels at a range that grows with their maker's Intelligence.\n\n**World**\n- Anyone can pack up and take anyone else's machines with a Capsule. Stealing is part of the game.\n- Set someone you're carrying down in front of a Rejuvenation Tank to put them in; it brings people round a little faster.\n- Roofs built over outer walls block sight from inside and out.\n- New tech: the Prospector, which points you to nearby ore.\n- Namek's twin doors lead inside again.\n- The black between interior rooms can't be dug through.\n\n**Characters**\n- Children can wear shoes and boots, and children and babies show their eye colour.\n",
+ "version": "v0.8.0",
+ "notes": "## What's new\n\n**Technology**\n- Tech is sorted into tiers (Primitive, Mechanical, Electronic, Advanced Electronic, Biomedical, Gravitational, Spacefaring, Cybernetic); higher Intelligence reveals more.\n- Building costs ten times as much ore (Blank Keys and Bandages are unchanged); weights cost 3 Stone per pound. New heavy weights up to 800 lb.\n- Studying raises Intelligence more slowly, and faster with each Study rank.\n- The Prospector and Locator show a radar centred on you, with range set by their maker's Intelligence.\n- Gravity Machines take settings like 2.5, and their maximum depends on their maker's Intelligence.\n- Anyone holding a key cut for a door can manage it and change its password. You can't fly over a built roof.\n\n**Training**\n- New stat: Can Lift. Weights slow you and lower your power while worn, but train you faster: best near what you can lift, worse if far too heavy. Gravity makes them feel heavier.\n- Repeating a technique over and over gives much less mastery; real use counts most.\n\n**Ki techniques**\n- Choose how much Ki a designed technique uses (25% to 200%): more costs more and hits harder.\n- Choose how it's called out: shouted on release, chanted while charging, a line while charging and another on release, or silent.\n- Edit your own designed techniques (rank techniques can't be changed).\n- A charged blast that meets a beam starts a struggle if you hold your ground; otherwise it bursts against it.\n- Combined beams show their mixed colour properly.\n\n**Saiyans**\n- New rank: Saiyan Ruler, who can name others Saiyan Royalty (/royalty and /unroyalty) and alone may teach False Moon to Royalty.\n- Oozaru Control can't be taught: Royalty have it, and others may discover it by trying to control their Oozaru. Each try trains it.\n\n**Interface**\n- Keys 1 to 6 fire techniques, Y mines, holding Space keeps attacking, and limb targeting is a dropdown under your body. Having a child is in the Actions tab.\n- Scrolling over the interface no longer zooms; chat stays put when you've scrolled up, and floods of messages no longer garble it.\n- Smaller text in the Items, Skills, Tech and Build tabs.\n- Trees outside no longer show through roofs when you're indoors.\n\n**Admins**\n- World settings (soft caps, gains, timescale and more) can be changed in the Admin menu; changes are saved and logged.\n",
  "downloads": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-   "size": 66490466
+   "size": 66535695
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-   "size": 56904924
+   "size": 56950153
   }
  },
  "servers": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-   "size": 63928480
+   "size": 63973943
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-   "size": 54270254
+   "size": 54315717
   }
  }
 }

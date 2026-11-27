@@ -1,40 +1,33 @@
 ## What's new
 
+**Technology**
+- Tech is sorted into tiers (Primitive, Mechanical, Electronic, Advanced Electronic, Biomedical, Gravitational, Spacefaring, Cybernetic); higher Intelligence reveals more.
+- Building costs ten times as much ore (Blank Keys and Bandages are unchanged); weights cost 3 Stone per pound. New heavy weights up to 800 lb.
+- Studying raises Intelligence more slowly, and faster with each Study rank.
+- The Prospector and Locator show a radar centred on you, with range set by their maker's Intelligence.
+- Gravity Machines take settings like 2.5, and their maximum depends on their maker's Intelligence.
+- Anyone holding a key cut for a door can manage it and change its password. You can't fly over a built roof.
+
+**Training**
+- New stat: Can Lift. Weights slow you and lower your power while worn, but train you faster: best near what you can lift, worse if far too heavy. Gravity makes them feel heavier.
+- Repeating a technique over and over gives much less mastery; real use counts most.
+
+**Ki techniques**
+- Choose how much Ki a designed technique uses (25% to 200%): more costs more and hits harder.
+- Choose how it's called out: shouted on release, chanted while charging, a line while charging and another on release, or silent.
+- Edit your own designed techniques (rank techniques can't be changed).
+- A charged blast that meets a beam starts a struggle if you hold your ground; otherwise it bursts against it.
+- Combined beams show their mixed colour properly.
+
+**Saiyans**
+- New rank: Saiyan Ruler, who can name others Saiyan Royalty (/royalty and /unroyalty) and alone may teach False Moon to Royalty.
+- Oozaru Control can't be taught: Royalty have it, and others may discover it by trying to control their Oozaru. Each try trains it.
+
 **Interface**
-- The inventory is easier to read: each item shows its icon, name, a short description and its buttons.
-- Sell or drop a chosen number of an item, not just one or all.
-- Volume sliders (overall, music, sound effects) in the Esc menu, and the menu now sits on top of the chat box.
-- Your age shows in years and months.
+- Keys 1 to 6 fire techniques, Y mines, holding Space keeps attacking, and limb targeting is a dropdown under your body. Having a child is in the Actions tab.
+- Scrolling over the interface no longer zooms; chat stays put when you've scrolled up, and floods of messages no longer garble it.
+- Smaller text in the Items, Skills, Tech and Build tabs.
+- Trees outside no longer show through roofs when you're indoors.
 
-**Talking**
-- Chat channels are now Say, Whisper and Shout. You have to be able to see someone to hear them speak or see what they do; through a wall you only hear muffled voices. Whispers only carry to those right beside you, and shouts carry through walls (but strangers out of sight won't know who it was).
-- Speech bubbles appear over people as they talk, whisper, shout or act.
-
-**The Hyperbolic Time Chamber**
-- A year passes inside for every day outside: you train and age a year in a day.
-- The door is locked; the Earth Guardian holds its key and can open it for others for a short while.
-- After visiting, as much time must pass outside as passed for you inside before you can go back in.
-- Stay more than a year and a month and the door seals from within. Only Kai Kai can get anyone in or out, and those trapped keep aging...
-
-**Life and death**
-- Your body's age and your age by the calendar are tracked separately; your body stops aging while you're dead.
-- The dead leave a body behind; explosions leave a bloody mess, and a much stronger beam leaves nothing at all.
-- Losing a limb leaves blood on the ground.
-- Dragon Balls can bring back dead players even if they aren't online.
-
-**Combat**
-- Beams take far more power to thicken.
-- Fire a beam beside someone already firing one the same way and you can add yours to it: more power, mixed colours.
-- Auras only show on fighters with real power behind them.
-- Sense Ki reaches much further for big energies (anything under 1% of you can't be felt from afar), and scouters pick up power levels at a range that grows with their maker's Intelligence.
-
-**World**
-- Anyone can pack up and take anyone else's machines with a Capsule. Stealing is part of the game.
-- Set someone you're carrying down in front of a Rejuvenation Tank to put them in; it brings people round a little faster.
-- Roofs built over outer walls block sight from inside and out.
-- New tech: the Prospector, which points you to nearby ore.
-- Namek's twin doors lead inside again.
-- The black between interior rooms can't be dug through.
-
-**Characters**
-- Children can wear shoes and boots, and children and babies show their eye colour.
+**Admins**
+- World settings (soft caps, gains, timescale and more) can be changed in the Admin menu; changes are saved and logged.
