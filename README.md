@@ -2,9 +2,9 @@
 
 ## Playing (recommended: the launcher)
 1. Download the launcher for your system:
-   - Windows: [DBGenerations_Launcher.exe](https://github.com/Gregaman/DB-Generations-Remake-Releases/raw/main/launcher/DBGenerations_Launcher.exe)
-   - Linux: [DBGenerations_Launcher.x86_64](https://github.com/Gregaman/DB-Generations-Remake-Releases/raw/main/launcher/DBGenerations_Launcher.x86_64)
-2. Put it in its own folder and run it. It downloads the game into a `game` folder next to
+   - Windows: [DBGenerations_Launcher_Windows.zip](https://github.com/Gregaman/DB-Generations-Remake-Releases/raw/main/launcher/DBGenerations_Launcher_Windows.zip)
+   - Linux: [DBGenerations_Launcher_Linux.zip](https://github.com/Gregaman/DB-Generations-Remake-Releases/raw/main/launcher/DBGenerations_Launcher_Linux.zip)
+2. Unzip it into its own folder and run `DBGenerations_Launcher`. It downloads the game into a `game` folder next to
    itself, shows what's new, and offers each new version as it comes out. Press **Play**.
 
 Your characters, settings and keybinds are stored separately from the game files, so
