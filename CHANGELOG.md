@@ -1,26 +1,16 @@
 ## What's new
 
-**Interface**
-- Pop-up windows (the technique designer, shops, the admin menu and the rest) always open on top of the chat box and side panel, and stay on screen.
-- The Skills tab shows each technique as a card: name and key slot, then mastery and Teach. No more sideways scrolling.
-- The Stats tab only shows what your character would know about themselves. Energy is a percentage, and your languages are listed at the bottom.
+**World**
+- Walls between places the map keeps apart (rooms in different buildings or on different planets) can no longer be broken through. Ordinary and player-built walls still can.
+- Smashing walls, trees, buildings and machines throws up dust or smoke and flying debris.
+- Space pod craters fade away when the server restarts.
 
-**Training**
-- When a kind of training stops paying off, you're told your body is becoming resistant to it (about once a minute while you keep at it). It recovers more slowly than before.
-- The soft cap is much firmer: going well past it is close to impossible.
-- Trait points take more score each time: 1000, then 2000, then 3000...
-- Gravity no longer keeps raising Battle Power hour after hour. Your mastery of gravity gives a set bonus instead, and gravity you're already used to trains nothing.
+**Technology**
+- Weights are made to order: choose how many pounds you want (3 Stone per pound) and see the cost before building. Materialization can make weights too, up to your Force / 5 in pounds.
+- Pods, rejuvenation tanks, ships, gravity machines and turrets are tougher the smarter their builder. You can also put in up to double the materials for up to double the durability.
 
 **Combat**
-- A charged blast locked in a struggle with a beam stays a blast. If the beam gives out it flies on, or bursts if you let go.
-- Being knocked back stops your beam. Helpers who walk away or get knocked back drop out of a combined beam, taking their power and colour with them.
-
-**Languages**
-- You can choose to speak any language you know at 20% or better. Below 100%, some of your words come out wrong.
-
-**World**
-- Ore is scarcer, and only found on planets (not in space, indoors, the afterlife or the Time Chamber).
-
-**Admins**
-- The Admin menu shows hidden stats: Battle Power multipliers, gravity mastery, training payoffs, soft caps, form mastery and more.
-- New World settings: trait point costs and the gravity bonus.
+- Powering up or down while firing a beam strengthens or weakens it as you go. Each person in a combined beam counts at their own power.
+- Ki blasts hit walls and machines much harder (but not people).
+- Piercers are a fast, narrow line of ki that cuts through part of the target's defenses. They never struggle: meeting a beam, the stronger one destroys the other.
+- Ki Fists and Ki Blades glow in their technique's colour, and go out when you're knocked out.
