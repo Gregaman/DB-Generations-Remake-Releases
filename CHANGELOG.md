@@ -1,33 +1,26 @@
 ## What's new
 
-**Technology**
-- Tech is sorted into tiers (Primitive, Mechanical, Electronic, Advanced Electronic, Biomedical, Gravitational, Spacefaring, Cybernetic); higher Intelligence reveals more.
-- Building costs ten times as much ore (Blank Keys and Bandages are unchanged); weights cost 3 Stone per pound. New heavy weights up to 800 lb.
-- Studying raises Intelligence more slowly, and faster with each Study rank.
-- The Prospector and Locator show a radar centred on you, with range set by their maker's Intelligence.
-- Gravity Machines take settings like 2.5, and their maximum depends on their maker's Intelligence.
-- Anyone holding a key cut for a door can manage it and change its password. You can't fly over a built roof.
+**Interface**
+- Pop-up windows (the technique designer, shops, the admin menu and the rest) always open on top of the chat box and side panel, and stay on screen.
+- The Skills tab shows each technique as a card: name and key slot, then mastery and Teach. No more sideways scrolling.
+- The Stats tab only shows what your character would know about themselves. Energy is a percentage, and your languages are listed at the bottom.
 
 **Training**
-- New stat: Can Lift. Weights slow you and lower your power while worn, but train you faster: best near what you can lift, worse if far too heavy. Gravity makes them feel heavier.
-- Repeating a technique over and over gives much less mastery; real use counts most.
+- When a kind of training stops paying off, you're told your body is becoming resistant to it (about once a minute while you keep at it). It recovers more slowly than before.
+- The soft cap is much firmer: going well past it is close to impossible.
+- Trait points take more score each time: 1000, then 2000, then 3000...
+- Gravity no longer keeps raising Battle Power hour after hour. Your mastery of gravity gives a set bonus instead, and gravity you're already used to trains nothing.
 
-**Ki techniques**
-- Choose how much Ki a designed technique uses (25% to 200%): more costs more and hits harder.
-- Choose how it's called out: shouted on release, chanted while charging, a line while charging and another on release, or silent.
-- Edit your own designed techniques (rank techniques can't be changed).
-- A charged blast that meets a beam starts a struggle if you hold your ground; otherwise it bursts against it.
-- Combined beams show their mixed colour properly.
+**Combat**
+- A charged blast locked in a struggle with a beam stays a blast. If the beam gives out it flies on, or bursts if you let go.
+- Being knocked back stops your beam. Helpers who walk away or get knocked back drop out of a combined beam, taking their power and colour with them.
 
-**Saiyans**
-- New rank: Saiyan Ruler, who can name others Saiyan Royalty (/royalty and /unroyalty) and alone may teach False Moon to Royalty.
-- Oozaru Control can't be taught: Royalty have it, and others may discover it by trying to control their Oozaru. Each try trains it.
+**Languages**
+- You can choose to speak any language you know at 20% or better. Below 100%, some of your words come out wrong.
 
-**Interface**
-- Keys 1 to 6 fire techniques, Y mines, holding Space keeps attacking, and limb targeting is a dropdown under your body. Having a child is in the Actions tab.
-- Scrolling over the interface no longer zooms; chat stays put when you've scrolled up, and floods of messages no longer garble it.
-- Smaller text in the Items, Skills, Tech and Build tabs.
-- Trees outside no longer show through roofs when you're indoors.
+**World**
+- Ore is scarcer, and only found on planets (not in space, indoors, the afterlife or the Time Chamber).
 
 **Admins**
-- World settings (soft caps, gains, timescale and more) can be changed in the Admin menu; changes are saved and logged.
+- The Admin menu shows hidden stats: Battle Power multipliers, gravity mastery, training payoffs, soft caps, form mastery and more.
+- New World settings: trait point costs and the gravity bonus.
