@@ -1,24 +1,24 @@
 {
- "version": "v0.8.3",
- "notes": "## What's new\n\n**World**\n- Walls between places the map keeps apart (rooms in different buildings or on different planets) can no longer be broken through. Ordinary and player-built walls still can.\n- Smashing walls, trees, buildings and machines throws up dust or smoke and flying debris.\n- Space pod craters fade away when the server restarts.\n\n**Technology**\n- Weights are made to order: choose how many pounds you want (3 Stone per pound) and see the cost before building. Materialization can make weights too, up to your Force / 5 in pounds.\n- Pods, rejuvenation tanks, ships, gravity machines and turrets are tougher the smarter their builder. You can also put in up to double the materials for up to double the durability.\n\n**Combat**\n- Powering up or down while firing a beam strengthens or weakens it as you go. Each person in a combined beam counts at their own power.\n- Ki blasts hit walls and machines much harder (but not people).\n- Piercers are a fast, narrow line of ki that cuts through part of the target's defenses. They never struggle: meeting a beam, the stronger one destroys the other.\n- Ki Fists and Ki Blades glow in their technique's colour, and go out when you're knocked out.\n",
+ "version": "v0.8.4",
+ "notes": "## What's new\n\n**Characters**\n- Skin colour is now Pale, Tan or Dark. Androids still pick any colour, and Changelings shift the hue of their colouring instead.\n- Every race and age except eggs can choose an eye colour.\n- Children can wear nearly all clothing, and Ki Blades and Ki Fists show on them.\n- Namekians are asexual and can lay an egg on their own (\"Have a child\" with nobody in front of you).\n- Changelings can only have children with other Changelings.\n- Tuffles start on the south-west island of Vegeta.\n- The Changeling planet is called Icer.\n- Names can only be changed by an Admin.\n\n**Transformations**\n- Unlocking Super Saiyan for the first time is a moment: the Superform pose, lightning and a flash, for ten seconds.\n- That first transformation drains far less energy. After that, Super Saiyan drains energy until mastered.\n- Super Saiyans' eyes turn cyan and their tails turn gold.\n- Auras start to show faintly as soon as you power up, then grow to full strength.\n\n**Combat**\n- A beam's size follows how much damage it does: medium from strength 1,000, thick from 100,000. Wide beams also need about 1,000,000 Battle Power.\n- Knockback stops a beam you're firing, and walking away from a beam you're helping stops your help.\n- A released beam keeps flying for a few tiles before it fades.\n- Swords make your blows hit as if your Strength were 30% higher.\n- Ki Blades hit with Force and benefit from Laceration; Ki Fists hit with Force and benefit from Bone Breaker.\n- Sword and Ki Blade hits make a slashing sound and can splatter blood on the ground.\n- Fusion Dance needs both partners the same age and within 15% of each other's power. Fusions wear a Metamoran Vest (the old Fusion Vest), white pants, black boots and a blue belt.\n\n**Building**\n- Click and drag to lay pieces (right button takes them down), up to 8 tiles away. E still works.\n- New stair tiles: wood, stone, white and carpet.\n- Built beds look right, and resting (M) on either tile restores Rest.\n- A capsule house no longer plays a sound for every tile.\n\n**World**\n- Trees are drawn whole from outside, and hidden while you're indoors unless you can see their trunk.\n- The Dream World has its own music, and the appearance menu no longer interrupts the music.\n\n**Admins**\n- Moderation tools in F2: kick, timed bans by address, global chat mutes, deleting a player's buildings, and a list of bans with unbanning.\n- Admins can walk through walls, go invisible, spawn test dummies, and take down any building.\n- A tidier admin panel with a Battle Power editor, players' RP logs, and an optional catch-up boost for players far behind (off by default).\n\n**Server**\n- Protection against modified game clients: login lockouts after wrong passwords, a limit on new accounts per address, a speed limit on movement, a chat rate limit, and checks on teleporters and appearance changes.\n- The code behind the game is reorganised into smaller files, so future updates should come faster.\n",
  "downloads": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-   "size": 66555809
+   "size": 66747338
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-   "size": 56970267
+   "size": 57161796
   }
  },
  "servers": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-   "size": 63993648
+   "size": 64050498
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-   "size": 54335422
+   "size": 54392272
   }
  }
 }
