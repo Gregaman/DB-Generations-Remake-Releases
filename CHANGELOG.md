@@ -1,4 +1,65 @@
-## What's new
+# v0.9.3
+
+A big step toward the original game: training, combat, Battle Power and the economy now work the way they did in the original Dragon Ball Generations. This version is the base for the first wipe.
+
+**Training and sagas**
+- Training, meditating, sparring and ki attacks now give the original's gains. Battle Power grows straight from training, scaled by your Battle Power growth, your Gain and the current saga.
+- Gain starts higher the longer the world has run, rises slowly as you train, and drops when you're hungry, thirsty or tired.
+- Stats grow as they did in the original: training builds Strength and Endurance, meditation Energy and Resistance, sparring Offense, Defense, Strength and Endurance, and ki attacks Energy and Force. Everything adds a little Speed. Regeneration and Recovery don't grow from training.
+- The saga system is back, with all of the original's sagas. Each raises how fast everyone grows and how far they can go. Staff move the world from saga to saga, and everyone is told when a new one begins.
+- Past the saga's cap, gains drop sharply (Saga Cap), or fade gradually (Softcap). Staff choose which.
+- Mining is training now: it gives the same gains and wears on you the same way.
+- Holding Super Saiyan trains it as in the original: until it's mastered, it adds Battle Power every second. Mastery is much slower, and the drain falls as you master it.
+
+**Battle Power**
+- Battle Power now follows your remaining Health and Energy, as in the original.
+- Every race starts from the original's inborn Battle Power. Age no longer multiplies it.
+
+**Combat**
+- Hits and damage use the original's formulas. Dodging depends on Battle Power, Defense against Offense, and Speed. Damage depends on Battle Power, Strength against Endurance, and Speed.
+- Ki attacks use Force against Resistance and Battle Power, scaled by how much Energy the technique puts in.
+- Ki Fists and Ki Blades land a normal blow, plus ki damage from Force against Resistance. They drain more the more Energy they use.
+- Holding a raised power drains Energy the whole time, faster the higher you go. Running out drops you straight back to normal.
+
+**Ki Manipulation**
+- Works like the original's Energy Manipulation: up to 20 energy attacks and 20 energy melee forms of your own.
+- Each can use from 5% to 200% of the usual Energy. Academy Teachers, a new staff-appointed title, can go to 400%.
+- Techniques can now have a roleplay description.
+
+**Races**
+- Aliens choose one of the original's classes: General, Physical, Energy, Technician, Yardrat or Snatcher, plus a new Metamor class. Each has its own stats and growth, and some are where certain techniques begin. Any alien body suits any class.
+- Saiyans can awaken without staff: False Super Saiyan when their anger peaks in a fight, and Super Saiyan when someone close to them dies before their eyes. Both need enough Battle Power.
+- Namekians don't eat. They only need water, and have no hunger bar.
+
+**Characters**
+- Each account can have two characters. New Game asks which one to replace when you already have two, and Load Game asks which to play.
+- Family, known names, what you've built and your Dragon Balls belong to each character, not the account.
+- Stats appear as descriptions, such as Below Average or High, based on how each compares to your others, as in the original. Staff still see the numbers.
+- You can now pick your hair colour.
+
+**Clothing**
+- You start with no clothes. Clothes you buy appear in your inventory, where you wear them, take them off and pick their colour.
+- The clothing slots are gone from the appearance menu.
+
+**Economy**
+- Everyone in the world receives a 60 Zenni allowance at the start of each in-game month, as in the original. Training no longer pays Zenni.
+
+**Help and chat**
+- GM Help: type /gm and your message, or use the GM Help button in Actions, to ask the staff for help. Staff are notified, and you're told when someone takes your request and when it's resolved.
+- Coloured text now shows properly in chat and on the character sheet.
+- Global OOC chat is white, with each name in that player's chat colour. System messages are white.
+- Zenkai is no longer announced in chat.
+
+**Servers**
+- Dedicated servers restart themselves every 24 hours, with warnings an hour, 30, 10 and 5 minutes ahead and a final countdown. Each restart backs up the saves. Players log back in afterwards.
+- New server commands: restart, backup.
+- Save files now record their version, so future updates can upgrade old saves instead of needing a wipe.
+
+**Fixes**
+- New Game no longer crashes after the last update.
+
+
+# v0.9.0
 
 This update brings many of the original Dragon Ball Generations' own numbers and systems into the remake.
 
