@@ -11,6 +11,13 @@ Your characters, settings and keybinds are stored separately from the game files
 updating never touches them. Windows may warn about an unrecognised app the first time
 (the launcher isn't code-signed): choose "More info" → "Run anyway".
 
+## Hosting with the launcher
+The launcher's **Server** tab installs the dedicated server into a `server` folder next to it, starts
+and stops it, and keeps it up to date (a running server is warned, saved, stopped, updated and started
+again; `server.cfg` and `rules.txt` are kept). Tick "Update the server by itself" to have it do that
+on its own while the launcher is open. Launchers downloaded before v0.9.7.1 don't have the Server tab:
+download the launcher again to get it.
+
 ## Without the launcher
 Current version and changes: see [CHANGELOG.md](CHANGELOG.md).
 - [Windows game](https://github.com/Gregaman/DB-Generations-Remake-Releases/raw/main/builds/DBGenerations_Playtest_Windows.zip)

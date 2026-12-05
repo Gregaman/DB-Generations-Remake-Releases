@@ -1,3 +1,25 @@
+# v0.9.7.1
+
+**New launcher: it can run your server too**
+- The launcher has a new Server tab: install the dedicated server beside it, start and stop it, and update it. Updating a running server warns the players, saves, stops it, updates it and starts it again, keeping your server.cfg and rules. You can also let it update the server by itself while the launcher is open.
+- Playing works just as before, and your current launcher keeps updating the game. Download the new launcher (links in the README) only if you host a server.
+
+**Techniques train as in the original**
+- Each try at a technique you haven't mastered improves it a little (more with a good Energy and Speed, and twice as much under 25%), at most once every 5 seconds: trying again sooner simply fails. A technique then works with a chance equal to its mastery; mastered ones always work.
+- Firing blast after blast in quick succession doesn't need a fresh try each time.
+- Flight, Power Control, Kaioken, Regeneration and the Energy Shield now improve each time you use them, not while they're held.
+
+**Sensing ki works as in the original**
+- Sense Ki lists everyone within reach of your ki (your current Energy / 10 tiles) at the top left: their direction and their power as a % of yours. Put it on a slot to sense one person closely: their power to the nearest 20%, and how hurt they are. The percentages over people's heads are gone (scouters still show their readings).
+- New: Super Sense (Move Level 4). Use it to feel everyone on the world. Click someone to keep your senses on them: how far they're powered up, how hurt and tired they are, and their stats against yours.
+- New: Sense Galaxy (Move Level 15, Namekians and Kais): feel the great powers anywhere in the galaxy.
+- Sense and Super Sense come to Namekians, Aliens, Earthlings, Spirit Dolls, Half-Gods and Kais on their own; anyone can still be taught them.
+
+**Fixes**
+- Children's clothes fit properly: no more clothes sticking out past the body, or shifting about while training.
+- A released beam that runs into something it can't break is now spent against it, instead of hanging there forever.
+- The server now closes properly when stopped (it could hang with its console open, which also got in the way of its daily restart).
+
 # v0.9.7
 
 **Sparring partners**
