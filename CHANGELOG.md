@@ -1,3 +1,17 @@
+# v0.9.4
+
+**Body sizes work as they did in the original**
+- Small and Large bodies now roll their own effects once, when the character is made, instead of a flat 15%.
+- Small: agile but vulnerable to heavy blows. Strength and Endurance grow more slowly, while Speed, Offense, Defense, Regeneration and Recovery grow faster.
+- Large: like a giant, or heavily built with a lot of muscle. Strength grows much faster and Endurance faster still, while Speed, Offense, Defense, Regeneration and Recovery grow more slowly.
+- Medium is the regular body type and changes nothing.
+- Size changes how fast your stats grow, not where they start.
+- Characters made before this update roll their size the first time they log in. Their current stats are kept.
+
+**Servers**
+- The server guide's systemd example now restarts the server after the daily restart.
+
+
 # v0.9.3
 
 A big step toward the original game: training, combat, Battle Power and the economy now work the way they did in the original Dragon Ball Generations. This version is the base for the first wipe.
