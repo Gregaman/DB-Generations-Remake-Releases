@@ -1,3 +1,11 @@
+# v0.9.5
+
+**Battle Power**
+- Gravity now only adds Battle Power for the gravity you've mastered beyond what you could bear when your character was made. New characters start at their race's own inborn Battle Power instead of thousands more from their starting gravity.
+- Gravity you master through training still adds 1,000 Battle Power for each point, as before.
+- Existing characters update automatically. Their Battle Power drops to what it should be, keeping everything they've earned from training.
+
+
 # v0.9.4
 
 **Body sizes work as they did in the original**
