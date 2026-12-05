@@ -1,3 +1,24 @@
+# v0.9.7
+
+**Sparring partners**
+- Saibaman Seeds are now sold in shops for 200 Zenni. Plant one and a Saibaman grows beside you, about as strong as you are. Hit it to start a spar and it fights back. It never kills, and it crumbles away when knocked out, when you leave, or with /dismiss.
+- New technique, Multi-Form (Move Level 8, and part of the Crane Hermit rank): split into two or more bodies, up to four as you master it. Your Battle Power and combat stats are shared equally among them, and every extra body costs Energy to keep. Spar with yourself, and use it again to become one.
+- Sparring a Saibaman trains you less than sparring a real person, and sparring your own Multi-Form trains you less still.
+
+**Techniques**
+- Flight now always costs a little Energy, even when fully mastered. Good Recovery keeps up with it; run dry and you land.
+- Watching someone use a technique you know only helps when they do it right. Each successful sighting saves up 1% mastery, up to 5%, which you get the next time you try it yourself.
+
+**Training**
+- Your body's resistance to one kind of training now wears off while you rest or are logged out, not only while doing other kinds of training, and it recovers a little faster.
+- The "becoming resistant" reminder comes half as often.
+
+**Looks**
+- Child-sized clothing no longer wobbles while training or moving, and lines up properly when flying left.
+
+**Staff**
+- The admin menu is split into tabs, shows each character's exact Move Level and lets staff edit it.
+
 # v0.9.6
 
 **Learning techniques works like the original**
