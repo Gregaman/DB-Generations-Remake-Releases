@@ -1,3 +1,34 @@
+# v0.9.6
+
+**Learning techniques works like the original**
+- Every hour you actively play, you get a chance to work out a new technique on your own. The chance grows with each try that comes up empty, and resets when you learn something. Time away from the keyboard doesn't count.
+- Which techniques can come to you depends on your new Move Level, which rises as you train, meditate and fight. Flight, Ki Blast and Sense Ki can come to you from the start; Zanzoken and Power Control need Move Level 3; Ki Manipulation and the Fusion Dance need 8.
+- Your sheet shows your Move Level. Characters made before this update start with credit for a month of training.
+
+**Combat**
+- Attacks can no longer be aimed, as in the original. A blow that gets through hits the head or the torso at random, and head hits do 50% more damage.
+- Limbs are hurt, broken or severed only when they're used to block a blow.
+- The head and torso can't be broken.
+- New Injure action: break a limb of someone lying unconscious beside you, if you're strong enough to.
+- Zanzoken can't be used while training or digging. Using it while meditating pauses your meditation recovery for three seconds.
+- The world's own walls, trees and rocks are much harder to break.
+
+**Training**
+- Training or mining near other people who are doing the same gives better gains: +10% for two people, +15% for three, +17.25% for four or more.
+
+**Bandages**
+- A bandage is used on one body part of your choice, and only appears there.
+- It starts working after 30 seconds: that part mends much faster, and Health recovers a little faster. Take it off before then and you get it back; after that it's used up.
+
+**Looks**
+- Wear as many clothes as you like. Each new piece goes on over the others.
+- The appearance menu is gone. Shopkeepers will restyle and recolour your hair for 200 Zenni, and the staff can change your body if you ask (/gm).
+- Your stats are now described against Strength, Endurance, Speed, Force, Resistance, Offense and Defense only, as in the original.
+
+**Fixes**
+- The Piercer is now the same colour along its whole length.
+
+
 # v0.9.5.1
 
 **Battle Power fix**

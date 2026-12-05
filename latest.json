@@ -1,24 +1,24 @@
 {
- "version": "v0.9.5.1",
- "notes": "## What's new\n\n**Battle Power fix**\n- Gravity mastery now raises Battle Power in proportion: mastering 1% more gravity than you started with gives you 1% more Battle Power. Before this, even a tiny gain in gravity mastery could multiply a new character's Battle Power many times over.\n- Existing characters update automatically, keeping all their training and gravity mastery.\n",
+ "version": "v0.9.6",
+ "notes": "## What's new\n\n**Learning techniques works like the original**\n- Every hour you actively play, you get a chance to work out a new technique on your own. The chance grows with each try that comes up empty, and resets when you learn something. Time away from the keyboard doesn't count.\n- Which techniques can come to you depends on your new Move Level, which rises as you train, meditate and fight. Flight, Ki Blast and Sense Ki can come to you from the start; Zanzoken and Power Control need Move Level 3; Ki Manipulation and the Fusion Dance need 8.\n- Your sheet shows your Move Level. Characters made before this update start with credit for a month of training.\n\n**Combat**\n- Attacks can no longer be aimed, as in the original. A blow that gets through hits the head or the torso at random, and head hits do 50% more damage.\n- Limbs are hurt, broken or severed only when they're used to block a blow.\n- The head and torso can't be broken.\n- New Injure action: break a limb of someone lying unconscious beside you, if you're strong enough to.\n- Zanzoken can't be used while training or digging. Using it while meditating pauses your meditation recovery for three seconds.\n- The world's own walls, trees and rocks are much harder to break.\n\n**Training**\n- Training or mining near other people who are doing the same gives better gains: +10% for two people, +15% for three, +17.25% for four or more.\n\n**Bandages**\n- A bandage is used on one body part of your choice, and only appears there.\n- It starts working after 30 seconds: that part mends much faster, and Health recovers a little faster. Take it off before then and you get it back; after that it's used up.\n\n**Looks**\n- Wear as many clothes as you like. Each new piece goes on over the others.\n- The appearance menu is gone. Shopkeepers will restyle and recolour your hair for 200 Zenni, and the staff can change your body if you ask (/gm).\n- Your stats are now described against Strength, Endurance, Speed, Force, Resistance, Offense and Defense only, as in the original.\n\n**Fixes**\n- The Piercer is now the same colour along its whole length.\n",
  "downloads": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-   "size": 67163609
+   "size": 67182765
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-   "size": 57499577
+   "size": 57518733
   }
  },
  "servers": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-   "size": 64392536
+   "size": 64410305
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-   "size": 54644393
+   "size": 54662162
   }
  }
 }
