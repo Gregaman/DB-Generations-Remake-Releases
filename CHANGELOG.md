@@ -1,3 +1,13 @@
+# v0.9.7.2
+
+**Techniques**
+- Failing a technique can wear you out again, as in the original: a failed try (including one made too soon after the last) may cost a quarter of your Energy, half of it, or now and then all of it. Mastered techniques never fail.
+- Saiyans and Half-Saiyans can now work out Sense Ki on their own.
+
+**Training**
+- Resistance to a kind of training stops building once it has hit bottom, so it never takes more than about two hours away from that training (resting, logged out, or doing other kinds) to feel fresh again. About an hour and a half gets you past the point where you're warned. Mining counts as Training.
+- The training payoff shown now counts the rest you've had since you last trained.
+
 # v0.9.7.1
 
 **New launcher: it can run your server too**

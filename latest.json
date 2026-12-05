@@ -1,24 +1,24 @@
 {
- "version": "v0.9.7.1",
- "notes": "## What's new\n\n**New launcher: it can run your server too**\n- The launcher has a new Server tab: install the dedicated server beside it, start and stop it, and update it. Updating a running server warns the players, saves, stops it, updates it and starts it again, keeping your server.cfg and rules. You can also let it update the server by itself while the launcher is open.\n- Playing works just as before, and your current launcher keeps updating the game. Download the new launcher (links in the README) only if you host a server.\n\n**Techniques train as in the original**\n- Each try at a technique you haven't mastered improves it a little (more with a good Energy and Speed, and twice as much under 25%), at most once every 5 seconds: trying again sooner simply fails. A technique then works with a chance equal to its mastery; mastered ones always work.\n- Firing blast after blast in quick succession doesn't need a fresh try each time.\n- Flight, Power Control, Kaioken, Regeneration and the Energy Shield now improve each time you use them, not while they're held.\n\n**Sensing ki works as in the original**\n- Sense Ki lists everyone within reach of your ki (your current Energy / 10 tiles) at the top left: their direction and their power as a % of yours. Put it on a slot to sense one person closely: their power to the nearest 20%, and how hurt they are. The percentages over people's heads are gone (scouters still show their readings).\n- New: Super Sense (Move Level 4). Use it to feel everyone on the world. Click someone to keep your senses on them: how far they're powered up, how hurt and tired they are, and their stats against yours.\n- New: Sense Galaxy (Move Level 15, Namekians and Kais): feel the great powers anywhere in the galaxy.\n- Sense and Super Sense come to Namekians, Aliens, Earthlings, Spirit Dolls, Half-Gods and Kais on their own; anyone can still be taught them.\n\n**Fixes**\n- Children's clothes fit properly: no more clothes sticking out past the body, or shifting about while training.\n- A released beam that runs into something it can't break is now spent against it, instead of hanging there forever.\n- The server now closes properly when stopped (it could hang with its console open, which also got in the way of its daily restart).\n",
+ "version": "v0.9.7.2",
+ "notes": "## What's new\n\n**Techniques**\n- Failing a technique can wear you out again, as in the original: a failed try (including one made too soon after the last) may cost a quarter of your Energy, half of it, or now and then all of it. Mastered techniques never fail.\n- Saiyans and Half-Saiyans can now work out Sense Ki on their own.\n\n**Training**\n- Resistance to a kind of training stops building once it has hit bottom, so it never takes more than about two hours away from that training (resting, logged out, or doing other kinds) to feel fresh again. About an hour and a half gets you past the point where you're warned. Mining counts as Training.\n- The training payoff shown now counts the rest you've had since you last trained.\n",
  "downloads": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-   "size": 66989141
+   "size": 66990201
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-   "size": 57403599
+   "size": 57404659
   }
  },
  "servers": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-   "size": 64183223
+   "size": 64184104
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-   "size": 54513553
+   "size": 54514434
   }
  }
 }
