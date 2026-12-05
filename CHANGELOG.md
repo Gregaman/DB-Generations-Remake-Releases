@@ -1,3 +1,10 @@
+# v0.9.5.1
+
+**Battle Power fix**
+- Gravity mastery now raises Battle Power in proportion: mastering 1% more gravity than you started with gives you 1% more Battle Power. Before this, even a tiny gain in gravity mastery could multiply a new character's Battle Power many times over.
+- Existing characters update automatically, keeping all their training and gravity mastery.
+
+
 # v0.9.5
 
 **Battle Power**

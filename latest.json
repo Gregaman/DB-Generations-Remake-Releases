@@ -1,24 +1,24 @@
 {
- "version": "v0.9.5",
- "notes": "## What's new\n\n**Battle Power**\n- Gravity now only adds Battle Power for the gravity you've mastered beyond what you could bear when your character was made. New characters start at their race's own inborn Battle Power instead of thousands more from their starting gravity.\n- Gravity you master through training still adds 1,000 Battle Power for each point, as before.\n- Existing characters update automatically. Their Battle Power drops to what it should be, keeping everything they've earned from training.\n",
+ "version": "v0.9.5.1",
+ "notes": "## What's new\n\n**Battle Power fix**\n- Gravity mastery now raises Battle Power in proportion: mastering 1% more gravity than you started with gives you 1% more Battle Power. Before this, even a tiny gain in gravity mastery could multiply a new character's Battle Power many times over.\n- Existing characters update automatically, keeping all their training and gravity mastery.\n",
  "downloads": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-   "size": 67163456
+   "size": 67163609
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-   "size": 57499424
+   "size": 57499577
   }
  },
  "servers": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-   "size": 64391986
+   "size": 64392536
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-   "size": 54643843
+   "size": 54644393
   }
  }
 }
