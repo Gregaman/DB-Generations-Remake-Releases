@@ -1,3 +1,26 @@
+# v0.9.7.3
+
+**Fighting**
+- Blocking now hurts the limb you block with (your Health still takes nothing). A new "Block with" choice on the Combat tab picks arms (either one, as it comes), the left or right arm, or your legs.
+- Blocking with a broken limb stops nothing: you're hurt as if hit, and the break gets worse and takes longer to mend.
+- Anger fades as in the original: the more you were hit, the sooner you calm down.
+
+**Techniques**
+- Flying costs much more Energy: 20% of your max a second when you're new to it, down to 1% a second when mastered.
+- Sense Ki only lists everyone nearby on its own once you've mastered it; until then, use it from a slot.
+- You have to master a technique before you can teach it.
+- Ki Fists and Ki Blades only appear on the hand the technique was designed for.
+
+**The world**
+- The full moon now rises over every planet with a night: Earth, Vegeta, Icer and the player planets (not Namek, whose suns never set). Player planets now have day and night.
+- Saibaman Seeds are planted, not eaten: a Saibaman climbs out of the ground. Others only see it happen if they're nearby.
+
+**Looks and chat**
+- You can now see other players turn to face a direction.
+- A "..." shows over someone while they're typing.
+- The shop's Hair tab shows you wearing each style, in the colour you pick.
+- Children's clothes follow the body properly when walking and flying (no more floating shoes or clothes shifting when flying left).
+
 # v0.9.7.2
 
 **Techniques**

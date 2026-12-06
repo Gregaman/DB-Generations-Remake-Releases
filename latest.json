@@ -1,24 +1,24 @@
 {
- "version": "v0.9.7.2",
- "notes": "## What's new\n\n**Techniques**\n- Failing a technique can wear you out again, as in the original: a failed try (including one made too soon after the last) may cost a quarter of your Energy, half of it, or now and then all of it. Mastered techniques never fail.\n- Saiyans and Half-Saiyans can now work out Sense Ki on their own.\n\n**Training**\n- Resistance to a kind of training stops building once it has hit bottom, so it never takes more than about two hours away from that training (resting, logged out, or doing other kinds) to feel fresh again. About an hour and a half gets you past the point where you're warned. Mining counts as Training.\n- The training payoff shown now counts the rest you've had since you last trained.\n",
+ "version": "v0.9.7.3",
+ "notes": "## What's new\n\n**Fighting**\n- Blocking now hurts the limb you block with (your Health still takes nothing). A new \"Block with\" choice on the Combat tab picks arms (either one, as it comes), the left or right arm, or your legs.\n- Blocking with a broken limb stops nothing: you're hurt as if hit, and the break gets worse and takes longer to mend.\n- Anger fades as in the original: the more you were hit, the sooner you calm down.\n\n**Techniques**\n- Flying costs much more Energy: 20% of your max a second when you're new to it, down to 1% a second when mastered.\n- Sense Ki only lists everyone nearby on its own once you've mastered it; until then, use it from a slot.\n- You have to master a technique before you can teach it.\n- Ki Fists and Ki Blades only appear on the hand the technique was designed for.\n\n**The world**\n- The full moon now rises over every planet with a night: Earth, Vegeta, Icer and the player planets (not Namek, whose suns never set). Player planets now have day and night.\n- Saibaman Seeds are planted, not eaten: a Saibaman climbs out of the ground. Others only see it happen if they're nearby.\n\n**Looks and chat**\n- You can now see other players turn to face a direction.\n- A \"...\" shows over someone while they're typing.\n- The shop's Hair tab shows you wearing each style, in the colour you pick.\n- Children's clothes follow the body properly when walking and flying (no more floating shoes or clothes shifting when flying left).\n",
  "downloads": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-   "size": 66990201
+   "size": 67001464
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-   "size": 57404659
+   "size": 57415922
   }
  },
  "servers": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-   "size": 64184104
+   "size": 64190104
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-   "size": 54514434
+   "size": 54520434
   }
  }
 }
