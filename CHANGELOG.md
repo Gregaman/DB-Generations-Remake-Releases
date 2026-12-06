@@ -1,3 +1,29 @@
+# v0.9.7.4
+
+**The window**
+- A new look closer to the original's: the game in the top-left, in-character chat under it, the tabs top-right and OOC chat below them, all framed in lines that fade from red to white.
+- Your Health, Energy and needs bars sit in the game's top-left corner and your limbs' health in its top-right.
+- Smaller text by default, and a new **Text size** setting in the Menu (Escape).
+
+**Help and story**
+- **How to Play** in the Menu: a guide to the screen, staying alive, getting stronger, techniques, fighting, technology and roleplay, using your own key bindings.
+- **Story** in the Menu (or `/story`): the main story of this world, written by the host, so you can make a character that fits it. **Rules** is there too.
+- Hints and messages that pointed at old menus now point at the right tabs and your actual keys (e.g. bought clothes are worn from the Items tab).
+- The "..." while typing now shows over your own head too.
+
+**Mining**
+- Dug spots turn to bare dirt.
+- At the start of each in-game month the ore starts over: dug spots grow back and every vein is laid out somewhere new, so nobody can fence in the good ore for good.
+
+**Fighting**
+- Saiyans (and everyone else with Zenkai) now get it when a limb breaks while blocking, when someone breaks it while they're unconscious, and when they're slammed into a wall.
+
+**Clothes**
+- Two new pieces in the shops: the Risu Suit and the Risu Coat (worn over any top).
+
+**For hosts**
+- `story.txt` beside `server.cfg` holds the world's story; type `story` in the console to reload it.
+
 # v0.9.7.3
 
 **Fighting**
