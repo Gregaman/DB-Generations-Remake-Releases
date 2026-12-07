@@ -1,3 +1,39 @@
+# v0.9.8
+
+**Bigger planets**
+- Earth, Namek, Vegeta and Icer have grown: each original map now sits in the middle of four times the area, with new islands and landmasses all round in the planet's own style. Everything on them (characters, ships, machines, buildings, dropped items) moves with the old map when the server updates.
+
+**Player-owned planets** (from the original)
+- Thirty-two small uncharted planets drift in Space. Fly a ship or pod near one and its scanners discover it; then you can steer down onto it.
+- Each starts in its natives' hands, with defenders and turrets that attack visitors. Defenders are about as strong as the server's average character, more or less depending on the planet.
+- Knock out every defender and destroy every turret and the planet is yours. Its Planet Hub lets you rename it, choose friends its defences leave alone, sell or gift it, and buy upgrades: Mining Facilities and Economy (paid every month), more defenders and turrets, stronger ones, a Hospital and a Gravity Room.
+
+**Space**
+- Space travel takes longer: everything crosses Space 2.5 times slower, and the planets drift more slowly.
+- Ships, pods and people are drawn smaller in Space, and you reach a planet when your craft visibly reaches it.
+- The pod's glow is fixed (it pointed the wrong way and sat off the pod), and now trails behind a pod crossing Space.
+
+**Saiyans**
+- Each Saiyan has their own Oozaru multiplier, about 10x on average (existing Saiyans get theirs automatically).
+
+**Training**
+- Holding a beam trains like using ki, for as long as you hold it.
+- Training payoff recovers a little more slowly than last update (halfway back to before).
+
+**Items and clothes**
+- Weights can be shaped like any piece of clothing (or the weight bands), in any colour: on the Items tab.
+- The Items tab keeps its place when something changes, the Clothes list folds away, and each piece shows its icon in its colour.
+- Packing a building or machine into a capsule asks first. Everyone nearby hears a building being capsuled.
+
+**Characters and chat**
+- Kais can pick any skin colour; new Kais start on the colourless body.
+- Talking over a scouter is in your language, like speech.
+
+**For admins and hosts**
+- The admin menu's player details refresh live, and show the current form and its multiplier, the Oozaru multiplier, and the chance a player has of working out a technique on their own.
+- New commands: /planetdefences and /planetreset.
+- Update the server and the game together: the planets' maps changed.
+
 # v0.9.7.4
 
 **The window**
