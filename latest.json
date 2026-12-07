@@ -1,24 +1,24 @@
 {
- "version": "v0.9.8",
- "notes": "## What's new\n\n**Bigger planets**\n- Earth, Namek, Vegeta and Icer have grown: each original map now sits in the middle of four times the area, with new islands and landmasses all round in the planet's own style. Everything on them (characters, ships, machines, buildings, dropped items) moves with the old map when the server updates.\n\n**Player-owned planets** (from the original)\n- Thirty-two small uncharted planets drift in Space. Fly a ship or pod near one and its scanners discover it; then you can steer down onto it.\n- Each starts in its natives' hands, with defenders and turrets that attack visitors. Defenders are about as strong as the server's average character, more or less depending on the planet.\n- Knock out every defender and destroy every turret and the planet is yours. Its Planet Hub lets you rename it, choose friends its defences leave alone, sell or gift it, and buy upgrades: Mining Facilities and Economy (paid every month), more defenders and turrets, stronger ones, a Hospital and a Gravity Room.\n\n**Space**\n- Space travel takes longer: everything crosses Space 2.5 times slower, and the planets drift more slowly.\n- Ships, pods and people are drawn smaller in Space, and you reach a planet when your craft visibly reaches it.\n- The pod's glow is fixed (it pointed the wrong way and sat off the pod), and now trails behind a pod crossing Space.\n\n**Saiyans**\n- Each Saiyan has their own Oozaru multiplier, about 10x on average (existing Saiyans get theirs automatically).\n\n**Training**\n- Holding a beam trains like using ki, for as long as you hold it.\n- Training payoff recovers a little more slowly than last update (halfway back to before).\n\n**Items and clothes**\n- Weights can be shaped like any piece of clothing (or the weight bands), in any colour: on the Items tab.\n- The Items tab keeps its place when something changes, the Clothes list folds away, and each piece shows its icon in its colour.\n- Packing a building or machine into a capsule asks first. Everyone nearby hears a building being capsuled.\n\n**Characters and chat**\n- Kais can pick any skin colour; new Kais start on the colourless body.\n- Talking over a scouter is in your language, like speech.\n\n**For admins and hosts**\n- The admin menu's player details refresh live, and show the current form and its multiplier, the Oozaru multiplier, and the chance a player has of working out a technique on their own.\n- New commands: /planetdefences and /planetreset.\n- Update the server and the game together: the planets' maps changed.\n",
+ "version": "v0.9.8.1",
+ "notes": "## What's new\n\n**Fighting**\n- Battle Power's edge is softer: someone twice your power now out-fights you about 2 to 1 instead of 4 to 1, and energy attacks no longer multiply the gap. Big gaps still win decisively.\n- Zenkai matters for Saiyans: an injury from someone stronger raises your Battle Power by a share of theirs (up to ten times your own, never past them). Injuries from equals still help a little.\n- Techniques are called out by name at most once every 20 seconds, so fights don't flood the chat.\n\n**Seeing and hearing**\n- Limb breaks, transformations, knockouts and the like are only seen by people nearby (15 tiles), not the whole planet. Planet-wide events (the Eternal Dragon, the Dragon Balls scattering, the full moon) still reach everyone.\n- Player-owned planets are their own worlds: you can't see, hear or talk into the next planet over.\n\n**Sense Ki**\n- Sensing has its own Sense tab in the menu, which appears once you've mastered Sense Ki (or while wearing a scouter). The text that sat over the status bars is gone.\n- Sense Ki and Telepathy can be used while meditating.\n\n**Scouters**\n- Your says, shouts and whispers are carried to everyone wearing a scouter on your channel, in the language you speak (/scouter transmit on|off). A scouter can also pick up what people around you say (/scouter pickup on|off). /scouter shows the settings.\n- Scouters show their real look on the ground and in the inventory, and can be any colour (Items tab).\n\n**Items**\n- Weights are measured in kg.\n\n**For admins and hosts**\n- Only the same version of the game can connect to a server; an older or newer game is told to update.\n- A server refuses to load saves written by a newer version instead of scrambling them, and never moves a save's positions twice.\n- Admin Boost: reward a character by multiplying their Battle Power and stats (admin menu, with a confirmation).\n",
  "downloads": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-   "size": 67149409
+   "size": 67163935
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-   "size": 57563867
+   "size": 57578393
   }
  },
  "servers": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-   "size": 64301102
+   "size": 64314417
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-   "size": 54631433
+   "size": 54644748
   }
  }
 }

@@ -1,3 +1,30 @@
+# v0.9.8.1
+
+**Fighting**
+- Battle Power's edge is softer: someone twice your power now out-fights you about 2 to 1 instead of 4 to 1, and energy attacks no longer multiply the gap. Big gaps still win decisively.
+- Zenkai matters for Saiyans: an injury from someone stronger raises your Battle Power by a share of theirs (up to ten times your own, never past them). Injuries from equals still help a little.
+- Techniques are called out by name at most once every 20 seconds, so fights don't flood the chat.
+
+**Seeing and hearing**
+- Limb breaks, transformations, knockouts and the like are only seen by people nearby (15 tiles), not the whole planet. Planet-wide events (the Eternal Dragon, the Dragon Balls scattering, the full moon) still reach everyone.
+- Player-owned planets are their own worlds: you can't see, hear or talk into the next planet over.
+
+**Sense Ki**
+- Sensing has its own Sense tab in the menu, which appears once you've mastered Sense Ki (or while wearing a scouter). The text that sat over the status bars is gone.
+- Sense Ki and Telepathy can be used while meditating.
+
+**Scouters**
+- Your says, shouts and whispers are carried to everyone wearing a scouter on your channel, in the language you speak (/scouter transmit on|off). A scouter can also pick up what people around you say (/scouter pickup on|off). /scouter shows the settings.
+- Scouters show their real look on the ground and in the inventory, and can be any colour (Items tab).
+
+**Items**
+- Weights are measured in kg.
+
+**For admins and hosts**
+- Only the same version of the game can connect to a server; an older or newer game is told to update.
+- A server refuses to load saves written by a newer version instead of scrambling them, and never moves a save's positions twice.
+- Admin Boost: reward a character by multiplying their Battle Power and stats (admin menu, with a confirmation).
+
 # v0.9.8
 
 **Bigger planets**
