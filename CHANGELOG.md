@@ -1,3 +1,22 @@
+# v0.9.8.7
+
+**Traits, as in the original**
+- Traits are now Combat traits and Technology traits.
+- Combat: Bone Breaker (Attack Focus: pick a limb to go for; blows hurt limbs more), Laceration (sword and Ki Blade hits bleed), Deflection (Deflect Focus: hits can land on a limb of your choosing instead of your Health), Energy Deflection (Energy Deflect: your Energy can soak up hits), Energy Master (more maximum Energy), Energy Manipulation (techniques cost less Energy), Regeneration and Energy Recovery.
+- Technology: Android Knowledge, Cyborg Knowledge, Android Parts Knowledge and Cyborg Implants Knowledge (5 points each to build or install), Artificial Skin Knowledge (2 points), Efficiency (fewer materials), Studying (each rank adds Intelligence directly) and Self Cyborgification (installing parts in yourself goes right more often).
+- New commands on the Combat tab: Attack Focus, Deflect Focus, Energy Deflect, Diagnostic and Repair.
+- The old Efficient trait is gone; its points come back to spend. Studying ranks you already had add their Intelligence once the server updates.
+
+**Auras**
+- Change your aura's colour with the new Aura colour button in the Actions tab.
+- The aura grows with the body, so it covers an Oozaru.
+
+**Technology**
+- A gravity machine's field shows in red over its whole area (under roofs), and it stops at the walls of roofed buildings.
+- Nobody can stand on a rejuvenation tank, gravity machine or large drill.
+- Capsules pack up large drills.
+- Turning into an Oozaru inside a rejuvenation tank bursts you out of it.
+
 # v0.9.8.6
 
 **Trading**

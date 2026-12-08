@@ -1,24 +1,24 @@
 {
- "version": "v0.9.8.6",
- "notes": "## What's new\n\n**Trading**\n- Trade with the person you're facing or standing beside (Actions tab, Trade): both put up items and Zenni, both accept, and the exchange happens at once. Changing an offer un-accepts both sides; worn items can't be offered.\n\n**Large Drill**\n- New technology in the Gravitational tier (75 Intelligence): a heavy, Fuel-powered drill that digs every tile around it at once, each as fast as a shovel. Use it to collect the ore, refuel it, or switch it on and off. A Capsule packs it up.\n\n**Upgrading technology**\n- Smarter than the one who built a Gravity Machine, Turret, Rejuvenation Tank or Large Drill? Using it offers to upgrade it to your Intelligence for one of each material it's made from.\n\n**Pod Controllers**\n- Controllers start blank. Use one right beside a parked pod or ship to set it to that vehicle; whoever holds it can then call it. (Existing controllers need setting once.)\n\n**Fixes**\n- Potara Creation works.\n- The scouter button colours only its glass, inside the black outline.\n",
+ "version": "v0.9.8.7",
+ "notes": "## What's new\n\n**Traits, as in the original**\n- Traits are now Combat traits and Technology traits.\n- Combat: Bone Breaker (Attack Focus: pick a limb to go for; blows hurt limbs more), Laceration (sword and Ki Blade hits bleed), Deflection (Deflect Focus: hits can land on a limb of your choosing instead of your Health), Energy Deflection (Energy Deflect: your Energy can soak up hits), Energy Master (more maximum Energy), Energy Manipulation (techniques cost less Energy), Regeneration and Energy Recovery.\n- Technology: Android Knowledge, Cyborg Knowledge, Android Parts Knowledge and Cyborg Implants Knowledge (5 points each to build or install), Artificial Skin Knowledge (2 points), Efficiency (fewer materials), Studying (each rank adds Intelligence directly) and Self Cyborgification (installing parts in yourself goes right more often).\n- New commands on the Combat tab: Attack Focus, Deflect Focus, Energy Deflect, Diagnostic and Repair.\n- The old Efficient trait is gone; its points come back to spend. Studying ranks you already had add their Intelligence once the server updates.\n\n**Auras**\n- Change your aura's colour with the new Aura colour button in the Actions tab.\n- The aura grows with the body, so it covers an Oozaru.\n\n**Technology**\n- A gravity machine's field shows in red over its whole area (under roofs), and it stops at the walls of roofed buildings.\n- Nobody can stand on a rejuvenation tank, gravity machine or large drill.\n- Capsules pack up large drills.\n- Turning into an Oozaru inside a rejuvenation tank bursts you out of it.\n",
  "downloads": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-   "size": 67232594
+   "size": 67243316
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-   "size": 57647052
+   "size": 57657774
   }
  },
  "servers": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-   "size": 64368791
+   "size": 64377186
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-   "size": 54699122
+   "size": 54707517
   }
  }
 }
