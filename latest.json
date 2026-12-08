@@ -1,24 +1,24 @@
 {
- "version": "v0.9.8.1",
- "notes": "## What's new\n\n**Fighting**\n- Battle Power's edge is softer: someone twice your power now out-fights you about 2 to 1 instead of 4 to 1, and energy attacks no longer multiply the gap. Big gaps still win decisively.\n- Zenkai matters for Saiyans: an injury from someone stronger raises your Battle Power by a share of theirs (up to ten times your own, never past them). Injuries from equals still help a little.\n- Techniques are called out by name at most once every 20 seconds, so fights don't flood the chat.\n\n**Seeing and hearing**\n- Limb breaks, transformations, knockouts and the like are only seen by people nearby (15 tiles), not the whole planet. Planet-wide events (the Eternal Dragon, the Dragon Balls scattering, the full moon) still reach everyone.\n- Player-owned planets are their own worlds: you can't see, hear or talk into the next planet over.\n\n**Sense Ki**\n- Sensing has its own Sense tab in the menu, which appears once you've mastered Sense Ki (or while wearing a scouter). The text that sat over the status bars is gone.\n- Sense Ki and Telepathy can be used while meditating.\n\n**Scouters**\n- Your says, shouts and whispers are carried to everyone wearing a scouter on your channel, in the language you speak (/scouter transmit on|off). A scouter can also pick up what people around you say (/scouter pickup on|off). /scouter shows the settings.\n- Scouters show their real look on the ground and in the inventory, and can be any colour (Items tab).\n\n**Items**\n- Weights are measured in kg.\n\n**For admins and hosts**\n- Only the same version of the game can connect to a server; an older or newer game is told to update.\n- A server refuses to load saves written by a newer version instead of scrambling them, and never moves a save's positions twice.\n- Admin Boost: reward a character by multiplying their Battle Power and stats (admin menu, with a confirmation).\n",
+ "version": "v0.9.8.2",
+ "notes": "## What's new\n\n**Fighting**\n- Choose which limbs you block with by clicking them on the body display (top right): any combination of arms and legs, all of them, or none. Limbs you aren't blocking with are drawn faded. Everyone starts blocking with their arms, as before. (When aiming is on, right-click a limb to aim at it.)\n- Inside a rejuvenation tank you only heal: no training, meditating, digging, flying, attacking, ki or techniques (sensing and telepathy still work).\n\n**Scouters**\n- While you wear a scouter, its button appears under the body display, in your scouter's colour. Pressing it (everyone nearby sees you do) lets you turn transmission on or off, change the channel, scan somebody in view, or search for power levels in the distance.\n- If a scan or a search picks up a power the scouter can't read, it explodes and is gone.\n- Scouter talk now shows in the main chat; the separate Scouter chat channel is gone.\n- A scouter's colour now tints only its glass; the white parts stay white.\n\n**Building**\n- Turrets you place can be told who your allies are (E beside your own turret): it won't fire at them.\n- Furniture no longer blocks your view indoors; only walls and closed doors do.\n\n**Ships**\n- The largest ship is no longer cut off on one side, and its hull sits over its door.\n",
  "downloads": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-   "size": 67163935
+   "size": 67180998
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-   "size": 57578393
+   "size": 57595456
   }
  },
  "servers": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-   "size": 64314417
+   "size": 64321216
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-   "size": 54644748
+   "size": 54663692
   }
  }
 }

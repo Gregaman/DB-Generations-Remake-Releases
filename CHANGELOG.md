@@ -1,3 +1,22 @@
+# v0.9.8.2
+
+**Fighting**
+- Choose which limbs you block with by clicking them on the body display (top right): any combination of arms and legs, all of them, or none. Limbs you aren't blocking with are drawn faded. Everyone starts blocking with their arms, as before. (When aiming is on, right-click a limb to aim at it.)
+- Inside a rejuvenation tank you only heal: no training, meditating, digging, flying, attacking, ki or techniques (sensing and telepathy still work).
+
+**Scouters**
+- While you wear a scouter, its button appears under the body display, in your scouter's colour. Pressing it (everyone nearby sees you do) lets you turn transmission on or off, change the channel, scan somebody in view, or search for power levels in the distance.
+- If a scan or a search picks up a power the scouter can't read, it explodes and is gone.
+- Scouter talk now shows in the main chat; the separate Scouter chat channel is gone.
+- A scouter's colour now tints only its glass; the white parts stay white.
+
+**Building**
+- Turrets you place can be told who your allies are (E beside your own turret): it won't fire at them.
+- Furniture no longer blocks your view indoors; only walls and closed doors do.
+
+**Ships**
+- The largest ship is no longer cut off on one side, and its hull sits over its door.
+
 # v0.9.8.1
 
 **Fighting**
