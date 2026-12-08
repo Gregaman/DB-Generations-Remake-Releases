@@ -1,3 +1,17 @@
+# v0.9.8.5
+
+**Battle Power**
+- Gravity mastery's bonus no longer multiplies a huge inborn head start in full: above the server's typical Battle Power, it's worked out on a tapered amount. Nobody loses Battle Power they already had: the difference is kept for every existing character the first time the server runs this version.
+
+**Learning the basics**
+- The chance of working out a new technique really does climb 10% with every attempt that pays nothing out. It only goes back to the start when you actually learn something.
+
+**Chairs**
+- You can stand on chairs, the ones on the map and ones you build. Meditating on one restores some Rest (less than a bed).
+
+**For hosts**
+- The Linux server download no longer includes stray test files.
+
 # v0.9.8.4
 
 **Potara**

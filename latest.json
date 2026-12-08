@@ -1,24 +1,24 @@
 {
- "version": "v0.9.8.4",
- "notes": "## What's new\n\n**Potara**\n- Potara Earrings are worn on your character, one per ear: use an earring to choose which ear (use it again to take it off). One person can wear both.\n- When you put one on and someone right beside you wears the matching earring on their other ear, you both choose who will lead the fusion. If you both pick the same person, you fuse for good; if not, the fusion is rejected, so agree beforehand. Two people with earrings on the same ear don't fuse.\n- The Supreme Kai can make new pairs in a choice of colours (Potara Creation). Only earrings of the same colour fuse; the colour shows on the gem.\n\n**Space**\n- Pilots can step out of a ship or pod into Space from the flight menu (E), and fly back in. A pod waits where you left it.\n- Fly onto a planet from Space to drop down onto it.\n- Two ships stuck together in Space can now pull apart, and ships no longer arrive in Space on top of each other.\n\n**Building and training**\n- Walls and doors you build are sturdier the more Intelligence you have (twice as tough at 20, six times at 100). Walls built before this update keep their old toughness.\n- Gravity Machines go up to 10x at 70 Intelligence, plus 1x for every 2 more. Existing machines get the new limits.\n\n**Techniques**\n- Sense Ki and Telepathy really can be used while meditating now.\n- The call-out cooldown covers everything a technique has you say (its chant and charge-up lines too), not just its name.\n- Cosmic Observation no longer moves your body: you don't feel the gravity of the planet you're watching, and those around you still see you meditating.\n\n**Scouters**\n- The scouter button's colour only tints the glass, as it should; the outline, frame and button keep their own colours.\n",
+ "version": "v0.9.8.5",
+ "notes": "## What's new\n\n**Battle Power**\n- Gravity mastery's bonus no longer multiplies a huge inborn head start in full: above the server's typical Battle Power, it's worked out on a tapered amount. Nobody loses Battle Power they already had: the difference is kept for every existing character the first time the server runs this version.\n\n**Learning the basics**\n- The chance of working out a new technique really does climb 10% with every attempt that pays nothing out. It only goes back to the start when you actually learn something.\n\n**Chairs**\n- You can stand on chairs, the ones on the map and ones you build. Meditating on one restores some Rest (less than a bed).\n\n**For hosts**\n- The Linux server download no longer includes stray test files.\n",
  "downloads": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-   "size": 67194243
+   "size": 67196529
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-   "size": 57608701
+   "size": 57610987
   }
  },
  "servers": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-   "size": 64333829
+   "size": 64336242
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-   "size": 54676305
+   "size": 54666573
   }
  }
 }
