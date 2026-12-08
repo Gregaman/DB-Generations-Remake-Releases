@@ -1,3 +1,27 @@
+# v0.9.8.4
+
+**Potara**
+- Potara Earrings are worn on your character, one per ear: use an earring to choose which ear (use it again to take it off). One person can wear both.
+- When you put one on and someone right beside you wears the matching earring on their other ear, you both choose who will lead the fusion. If you both pick the same person, you fuse for good; if not, the fusion is rejected, so agree beforehand. Two people with earrings on the same ear don't fuse.
+- The Supreme Kai can make new pairs in a choice of colours (Potara Creation). Only earrings of the same colour fuse; the colour shows on the gem.
+
+**Space**
+- Pilots can step out of a ship or pod into Space from the flight menu (E), and fly back in. A pod waits where you left it.
+- Fly onto a planet from Space to drop down onto it.
+- Two ships stuck together in Space can now pull apart, and ships no longer arrive in Space on top of each other.
+
+**Building and training**
+- Walls and doors you build are sturdier the more Intelligence you have (twice as tough at 20, six times at 100). Walls built before this update keep their old toughness.
+- Gravity Machines go up to 10x at 70 Intelligence, plus 1x for every 2 more. Existing machines get the new limits.
+
+**Techniques**
+- Sense Ki and Telepathy really can be used while meditating now.
+- The call-out cooldown covers everything a technique has you say (its chant and charge-up lines too), not just its name.
+- Cosmic Observation no longer moves your body: you don't feel the gravity of the planet you're watching, and those around you still see you meditating.
+
+**Scouters**
+- The scouter button's colour only tints the glass, as it should; the outline, frame and button keep their own colours.
+
 # v0.9.8.3
 
 **Scouters**
