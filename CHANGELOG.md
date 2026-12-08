@@ -1,3 +1,21 @@
+# v0.9.8.6
+
+**Trading**
+- Trade with the person you're facing or standing beside (Actions tab, Trade): both put up items and Zenni, both accept, and the exchange happens at once. Changing an offer un-accepts both sides; worn items can't be offered.
+
+**Large Drill**
+- New technology in the Gravitational tier (75 Intelligence): a heavy, Fuel-powered drill that digs every tile around it at once, each as fast as a shovel. Use it to collect the ore, refuel it, or switch it on and off. A Capsule packs it up.
+
+**Upgrading technology**
+- Smarter than the one who built a Gravity Machine, Turret, Rejuvenation Tank or Large Drill? Using it offers to upgrade it to your Intelligence for one of each material it's made from.
+
+**Pod Controllers**
+- Controllers start blank. Use one right beside a parked pod or ship to set it to that vehicle; whoever holds it can then call it. (Existing controllers need setting once.)
+
+**Fixes**
+- Potara Creation works.
+- The scouter button colours only its glass, inside the black outline.
+
 # v0.9.8.5
 
 **Battle Power**

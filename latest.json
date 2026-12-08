@@ -1,24 +1,24 @@
 {
- "version": "v0.9.8.5",
- "notes": "## What's new\n\n**Battle Power**\n- Gravity mastery's bonus no longer multiplies a huge inborn head start in full: above the server's typical Battle Power, it's worked out on a tapered amount. Nobody loses Battle Power they already had: the difference is kept for every existing character the first time the server runs this version.\n\n**Learning the basics**\n- The chance of working out a new technique really does climb 10% with every attempt that pays nothing out. It only goes back to the start when you actually learn something.\n\n**Chairs**\n- You can stand on chairs, the ones on the map and ones you build. Meditating on one restores some Rest (less than a bed).\n\n**For hosts**\n- The Linux server download no longer includes stray test files.\n",
+ "version": "v0.9.8.6",
+ "notes": "## What's new\n\n**Trading**\n- Trade with the person you're facing or standing beside (Actions tab, Trade): both put up items and Zenni, both accept, and the exchange happens at once. Changing an offer un-accepts both sides; worn items can't be offered.\n\n**Large Drill**\n- New technology in the Gravitational tier (75 Intelligence): a heavy, Fuel-powered drill that digs every tile around it at once, each as fast as a shovel. Use it to collect the ore, refuel it, or switch it on and off. A Capsule packs it up.\n\n**Upgrading technology**\n- Smarter than the one who built a Gravity Machine, Turret, Rejuvenation Tank or Large Drill? Using it offers to upgrade it to your Intelligence for one of each material it's made from.\n\n**Pod Controllers**\n- Controllers start blank. Use one right beside a parked pod or ship to set it to that vehicle; whoever holds it can then call it. (Existing controllers need setting once.)\n\n**Fixes**\n- Potara Creation works.\n- The scouter button colours only its glass, inside the black outline.\n",
  "downloads": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-   "size": 67196529
+   "size": 67232594
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-   "size": 57610987
+   "size": 57647052
   }
  },
  "servers": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-   "size": 64336242
+   "size": 64368791
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-   "size": 54666573
+   "size": 54699122
   }
  }
 }
