@@ -1,3 +1,9 @@
+# v0.9.8.3
+
+**Scouters**
+- The scouter's button now sits under the body display in the game view (it had landed over the Items panel), and is drawn properly, in your scouter's colour.
+- Scouters show their own icon in the inventory and on the ground.
+
 # v0.9.8.2
 
 **Fighting**
