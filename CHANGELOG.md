@@ -1,3 +1,18 @@
+# v0.9.8.8
+
+**Items**
+- You can wear more than one set of the same weights at once. The inventory shows how many you have on, with Wear and Take off buttons.
+- Item descriptions now sit behind an Examine button, which prints them in your system messages.
+
+**Furniture**
+- Couches and benches work as seats, just like chairs: stand on them to sit, meditate and rest.
+
+**Fixes**
+- Climbing into a rejuvenation tank puts you inside it again, rather than beside it.
+
+**Staff**
+- Admins can narrate the story: /narrate for everyone nearby, /narrateall for the whole server.
+
 # v0.9.8.7
 
 **Traits, as in the original**

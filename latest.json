@@ -1,24 +1,24 @@
 {
- "version": "v0.9.8.7",
- "notes": "## What's new\n\n**Traits, as in the original**\n- Traits are now Combat traits and Technology traits.\n- Combat: Bone Breaker (Attack Focus: pick a limb to go for; blows hurt limbs more), Laceration (sword and Ki Blade hits bleed), Deflection (Deflect Focus: hits can land on a limb of your choosing instead of your Health), Energy Deflection (Energy Deflect: your Energy can soak up hits), Energy Master (more maximum Energy), Energy Manipulation (techniques cost less Energy), Regeneration and Energy Recovery.\n- Technology: Android Knowledge, Cyborg Knowledge, Android Parts Knowledge and Cyborg Implants Knowledge (5 points each to build or install), Artificial Skin Knowledge (2 points), Efficiency (fewer materials), Studying (each rank adds Intelligence directly) and Self Cyborgification (installing parts in yourself goes right more often).\n- New commands on the Combat tab: Attack Focus, Deflect Focus, Energy Deflect, Diagnostic and Repair.\n- The old Efficient trait is gone; its points come back to spend. Studying ranks you already had add their Intelligence once the server updates.\n\n**Auras**\n- Change your aura's colour with the new Aura colour button in the Actions tab.\n- The aura grows with the body, so it covers an Oozaru.\n\n**Technology**\n- A gravity machine's field shows in red over its whole area (under roofs), and it stops at the walls of roofed buildings.\n- Nobody can stand on a rejuvenation tank, gravity machine or large drill.\n- Capsules pack up large drills.\n- Turning into an Oozaru inside a rejuvenation tank bursts you out of it.\n",
+ "version": "v0.9.8.8",
+ "notes": "## What's new\n\n**Items**\n- You can wear more than one set of the same weights at once. The inventory shows how many you have on, with Wear and Take off buttons.\n- Item descriptions now sit behind an Examine button, which prints them in your system messages.\n\n**Furniture**\n- Couches and benches work as seats, just like chairs: stand on them to sit, meditate and rest.\n\n**Fixes**\n- Climbing into a rejuvenation tank puts you inside it again, rather than beside it.\n\n**Staff**\n- Admins can narrate the story: /narrate for everyone nearby, /narrateall for the whole server.\n",
  "downloads": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-   "size": 67243316
+   "size": 67245475
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-   "size": 57657774
+   "size": 57659933
   }
  },
  "servers": {
   "windows": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-   "size": 64377186
+   "size": 64379397
   },
   "linux": {
    "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-   "size": 54707517
+   "size": 54709728
   }
  }
 }
