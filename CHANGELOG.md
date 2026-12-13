@@ -1,6 +1,4 @@
-# v0.9.8.8
-
-## v0.9.9
+# v0.9.9
 
 **Alignment and the afterlife**
 - Every character now has an alignment, from saintly to monstrous. It's shown on your stats, and it changes with what you do: kills, wishes, and how others see you.
@@ -43,6 +41,8 @@
 **Reliability**
 - Saves are now written all-or-nothing and recover from an interrupted save or a backup; the server won't start over unreadable saves with an empty world.
 - Many fixes to trades, children, surgery, capsules, Body Swap and more, so nothing can be duplicated or lost when someone leaves, switches character or the server stops.
+
+# v0.9.8.8
 
 **Items**
 - You can wear more than one set of the same weights at once. The inventory shows how many you have on, with Wear and Take off buttons.
