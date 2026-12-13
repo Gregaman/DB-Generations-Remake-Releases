@@ -1,5 +1,49 @@
 # v0.9.8.8
 
+## v0.9.9
+
+**Alignment and the afterlife**
+- Every character now has an alignment, from saintly to monstrous. It's shown on your stats, and it changes with what you do: kills, wishes, and how others see you.
+- The Supreme Kai and the Demon Lord can bless or corrupt, and they review commendations and condemnations from other players. Anyone familiar with you (10 minutes together) can commend or condemn you.
+- Evil souls go to Hell when they die, and can't simply walk out. Good souls may keep their bodies; others wander as weaker spirits.
+- Mystify (and its dark counterpart) is a buff transformation tied to alignment.
+
+**Contacts**
+- A new Contacts tab: mark people as friends, allies, family or rivals. Shunkan Ido needs 30 minutes of familiarity with your destination.
+- Super Saiyan from grief now needs a real bond: a friend, ally or family member (known for at least an hour), or a rival killed by someone else.
+
+**New techniques**
+- Kai Revive and Demon Revive (give your own life to bring someone back), Power Lend, Self Sacrifice, Body Expand, Transmute, Fission, Demon Teleport, Kai Teleport, Decline, and a demon's soul-stealing technique.
+- Flight now has tiers: Super Flight (a faster, glowing, trailing sprint that trains harder) and Space Flight (fly straight off the planet).
+- Self Destruct now works as in the original: grab someone, glow, and explode in their arms.
+- Stances: create, learn and teach fighting stances.
+- Namekian ascension: Super Namekian, and an ascended form for Fission halves who reunite.
+
+**Fusion**
+- Potara Fusion is now permanent. Two wearers of a pair of earrings who can see each other agree on who leads and are pulled together for good. The one who gives up control watches and speaks through the fusion, and may start one new character with a head start.
+- Potara earrings can be thrown to someone you can see; they get a moment to catch it.
+- Fusions now combine both partners' Battle Power, and coming apart returns everyone as the fusion left them (including its belongings, injuries and age).
+- The Fusion Dance needs all four limbs; cyborg parts are shared in a fusion.
+
+**Dragon Balls**
+- New wishes: revive everyone, change your age, stay young forever, restore limbs, immortality, swap your body back, and undo a Potara fusion. Which wishes you can make depends on your alignment.
+- A Dragon Radar can be crafted from a locator; it calibrates to one ball before finding the rest.
+
+**More to do**
+- Sparring mode (on to begin with): pull your punches; you can break a limb but never tear one off.
+- Feed food or water to the person beside you.
+- Groups: make one, invite people, give ranks.
+- Rock Paper Scissors, best of three.
+- Bury bodies, or dig them back up. Bodies now stay through server restarts.
+- Yemma's Fruit and the Fruit of Might, and the Seed of Might, which grows a Tree of Might.
+- Crush your own scouter; aliens choose their home planet; newborns start beside their parent.
+- Deflect Focus and Attack Focus can be set to nothing, and deflection only lands on a limb you're blocking with.
+- Academies (off unless the server turns them on): masters can teach classes.
+
+**Reliability**
+- Saves are now written all-or-nothing and recover from an interrupted save or a backup; the server won't start over unreadable saves with an empty world.
+- Many fixes to trades, children, surgery, capsules, Body Swap and more, so nothing can be duplicated or lost when someone leaves, switches character or the server stops.
+
 **Items**
 - You can wear more than one set of the same weights at once. The inventory shows how many you have on, with Wear and Take off buttons.
 - Item descriptions now sit behind an Examine button, which prints them in your system messages.
