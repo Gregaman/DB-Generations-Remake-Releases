@@ -1,3 +1,14 @@
+# v0.9.9.2
+
+**New: Rested bonus**
+- Been away a while? After at least a day logged out, you bank rested time: 2 hours for every day you were gone, up to 14 hours.
+- While it lasts, training, meditating and studying gain 25% more. It only runs down while you're doing one of those, so you can take your time getting back into things.
+- You're told how much you have when you log in, and when it runs out. Server admins can adjust all of it in the server settings.
+
+**Fixes**
+- Hover Cars and Planes now move properly when you drive or fly them.
+- Parked Hover Cars, Planes and Space Pods are now solid: walk around them or fly over them. A Plane in flight or a Pod that's taken off can be passed under.
+
 # v0.9.9.1
 
 **New: Hover Cars and Planes**

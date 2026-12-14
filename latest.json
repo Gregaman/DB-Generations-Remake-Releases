@@ -1,24 +1,24 @@
 {
-  "version": "v0.9.9.1",
-  "notes": "## What's new\n\n**New: Hover Cars and Planes**\n- Two new buildable vehicles for getting around a planet without flying. Both skim over water, so characters who can't fly can finally cross the sea. Neither can go into Space.\n- **Hover Car** (Intelligence 40): seats two. The first one in drives; the passenger is shown sitting beside them.\n- **Plane** (Intelligence 60): seats eight and flies over walls and buildings as well as water.\n- Pick its colour when you set it down. The driver can repaint it, or repair it when it's damaged, from the E menu (both cost the same).\n- If the driver gets out, a passenger takes the wheel. They pack into capsules like other tech (only when empty).\n\n**Technology points**\n- Intelligence now earns Technology points: one for every 25 Intelligence. They buy Technology traits only (Android and Cyborg Knowledge, Parts, Implants and so on), and are spent before your ordinary trait points.\n- They count your current Intelligence, so existing characters already have theirs. Ordinary trait points can still be spent on Technology traits too.\n\n**Fixes**\n- The Super Flight aura now points the way you're flying.\n- Contact names in the Contacts tab no longer vanish after a moment.\n- The Kikoho charge bar no longer stays on screen after charging.\n- Items can no longer be dropped, traded, thrown or fed to others in the Dream World.\n- Packing a Rejuvenation Tank into a capsule now works when you're standing at its base or on it.",
+  "version": "v0.9.9.2",
+  "notes": "## What's new\n\n**New: Rested bonus**\n- Been away a while? After at least a day logged out, you bank rested time: 2 hours for every day you were gone, up to 14 hours.\n- While it lasts, training, meditating and studying gain 25% more. It only runs down while you're doing one of those, so you can take your time getting back into things.\n- You're told how much you have when you log in, and when it runs out. Server admins can adjust all of it in the server settings.\n\n**Fixes**\n- Hover Cars and Planes now move properly when you drive or fly them.\n- Parked Hover Cars, Planes and Space Pods are now solid: walk around them or fly over them. A Plane in flight or a Pod that's taken off can be passed under.",
   "downloads": {
     "windows": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-      "size": 67627098
+      "size": 67629647
     },
     "linux": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-      "size": 58041556
+      "size": 58044105
     }
   },
   "servers": {
     "windows": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-      "size": 64560728
+      "size": 64563479
     },
     "linux": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-      "size": 54891076
+      "size": 54893827
     }
   }
 }
