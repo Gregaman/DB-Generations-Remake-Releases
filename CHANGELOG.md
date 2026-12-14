@@ -1,3 +1,23 @@
+# v0.9.10
+
+**New: Hover Cars and Planes**
+- Two new buildable vehicles for getting around a planet without flying. Both skim over water, so characters who can't fly can finally cross the sea. Neither can go into Space.
+- **Hover Car** (Intelligence 40): seats two. The first one in drives; the passenger is shown sitting beside them.
+- **Plane** (Intelligence 60): seats eight and flies over walls and buildings as well as water.
+- Pick its colour when you set it down. The driver can repaint it, or repair it when it's damaged, from the E menu (both cost the same).
+- If the driver gets out, a passenger takes the wheel. They pack into capsules like other tech (only when empty).
+
+**Technology points**
+- Intelligence now earns Technology points: one for every 25 Intelligence. They buy Technology traits only (Android and Cyborg Knowledge, Parts, Implants and so on), and are spent before your ordinary trait points.
+- They count your current Intelligence, so existing characters already have theirs. Ordinary trait points can still be spent on Technology traits too.
+
+**Fixes**
+- The Super Flight aura now points the way you're flying.
+- Contact names in the Contacts tab no longer vanish after a moment.
+- The Kikoho charge bar no longer stays on screen after charging.
+- Items can no longer be dropped, traded, thrown or fed to others in the Dream World.
+- Packing a Rejuvenation Tank into a capsule now works when you're standing at its base or on it.
+
 # v0.9.9
 
 **Alignment and the afterlife**

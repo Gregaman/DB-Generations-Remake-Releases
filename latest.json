@@ -1,24 +1,24 @@
 {
- "version": "v0.9.9",
- "notes": "## What's new\n\n**Alignment and the afterlife**\n- Every character now has an alignment, from saintly to monstrous. It's shown on your stats, and it changes with what you do: kills, wishes, and how others see you.\n- The Supreme Kai and the Demon Lord can bless or corrupt, and they review commendations and condemnations from other players. Anyone familiar with you (10 minutes together) can commend or condemn you.\n- Evil souls go to Hell when they die, and can't simply walk out. Good souls may keep their bodies; others wander as weaker spirits.\n- Mystify (and its dark counterpart) is a buff transformation tied to alignment.\n\n**Contacts**\n- A new Contacts tab: mark people as friends, allies, family or rivals. Shunkan Ido needs 30 minutes of familiarity with your destination.\n- Super Saiyan from grief now needs a real bond: a friend, ally or family member (known for at least an hour), or a rival killed by someone else.\n\n**New techniques**\n- Kai Revive and Demon Revive (give your own life to bring someone back), Power Lend, Self Sacrifice, Body Expand, Transmute, Fission, Demon Teleport, Kai Teleport, Decline, and a demon's soul-stealing technique.\n- Flight now has tiers: Super Flight (a faster, glowing, trailing sprint that trains harder) and Space Flight (fly straight off the planet).\n- Self Destruct now works as in the original: grab someone, glow, and explode in their arms.\n- Stances: create, learn and teach fighting stances.\n- Namekian ascension: Super Namekian, and an ascended form for Fission halves who reunite.\n\n**Fusion**\n- Potara Fusion is now permanent. Two wearers of a pair of earrings who can see each other agree on who leads and are pulled together for good. The one who gives up control watches and speaks through the fusion, and may start one new character with a head start.\n- Potara earrings can be thrown to someone you can see; they get a moment to catch it.\n- Fusions now combine both partners' Battle Power, and coming apart returns everyone as the fusion left them (including its belongings, injuries and age).\n- The Fusion Dance needs all four limbs; cyborg parts are shared in a fusion.\n\n**Dragon Balls**\n- New wishes: revive everyone, change your age, stay young forever, restore limbs, immortality, swap your body back, and undo a Potara fusion. Which wishes you can make depends on your alignment.\n- A Dragon Radar can be crafted from a locator; it calibrates to one ball before finding the rest.\n\n**More to do**\n- Sparring mode (on to begin with): pull your punches; you can break a limb but never tear one off.\n- Feed food or water to the person beside you.\n- Groups: make one, invite people, give ranks.\n- Rock Paper Scissors, best of three.\n- Bury bodies, or dig them back up. Bodies now stay through server restarts.\n- Yemma's Fruit and the Fruit of Might, and the Seed of Might, which grows a Tree of Might.\n- Crush your own scouter; aliens choose their home planet; newborns start beside their parent.\n- Deflect Focus and Attack Focus can be set to nothing, and deflection only lands on a limb you're blocking with.\n- Academies (off unless the server turns them on): masters can teach classes.\n\n**Reliability**\n- Saves are now written all-or-nothing and recover from an interrupted save or a backup; the server won't start over unreadable saves with an empty world.\n- Many fixes to trades, children, surgery, capsules, Body Swap and more, so nothing can be duplicated or lost when someone leaves, switches character or the server stops.\n",
- "downloads": {
-  "windows": {
-   "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-   "size": 67531864
+  "version": "v0.9.10",
+  "notes": "## What's new\n\n**New: Hover Cars and Planes**\n- Two new buildable vehicles for getting around a planet without flying. Both skim over water, so characters who can't fly can finally cross the sea. Neither can go into Space.\n- **Hover Car** (Intelligence 40): seats two. The first one in drives; the passenger is shown sitting beside them.\n- **Plane** (Intelligence 60): seats eight and flies over walls and buildings as well as water.\n- Pick its colour when you set it down. The driver can repaint it, or repair it when it's damaged, from the E menu (both cost the same).\n- If the driver gets out, a passenger takes the wheel. They pack into capsules like other tech (only when empty).\n\n**Technology points**\n- Intelligence now earns Technology points: one for every 25 Intelligence. They buy Technology traits only (Android and Cyborg Knowledge, Parts, Implants and so on), and are spent before your ordinary trait points.\n- They count your current Intelligence, so existing characters already have theirs. Ordinary trait points can still be spent on Technology traits too.\n\n**Fixes**\n- The Super Flight aura now points the way you're flying.\n- Contact names in the Contacts tab no longer vanish after a moment.\n- The Kikoho charge bar no longer stays on screen after charging.\n- Items can no longer be dropped, traded, thrown or fed to others in the Dream World.\n- Packing a Rejuvenation Tank into a capsule now works when you're standing at its base or on it.",
+  "downloads": {
+    "windows": {
+      "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
+      "size": 67627098
+    },
+    "linux": {
+      "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
+      "size": 58041556
+    }
   },
-  "linux": {
-   "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-   "size": 57946322
+  "servers": {
+    "windows": {
+      "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
+      "size": 64560728
+    },
+    "linux": {
+      "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
+      "size": 54891076
+    }
   }
- },
- "servers": {
-  "windows": {
-   "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-   "size": 64540194
-  },
-  "linux": {
-   "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-   "size": 54870525
-  }
- }
 }
