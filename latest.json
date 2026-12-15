@@ -1,24 +1,24 @@
 {
-  "version": "v0.9.9.3",
-  "notes": "## What's new\n\n**New: Signs and Terminals**\n- **Signs** can now be built (Furniture, 1 stone). Press E in front of one to read it; if you built it, you can write on it.\n- The boards outside the Tournament Grounds can be read too (the Tournament itself isn't open yet).\n- **Terminals** now hold entries: press E to see a list of them and pick one to read. Whoever built the terminal can add, edit and delete entries, and can let anyone post (visitors can only change their own).\n\n**New: Light at night**\n- Torches on the map and built Lamps now light up their surroundings after dark, so you can keep your home lit.\n\n**Vehicles**\n- Hover Cars and Planes now have a top speed set by their builder's Intelligence and any extra materials put in when they're made.\n- At the wheel, G speeds up and H slows down. Hold Shift to boost to double speed, which burns Fuel.\n- Cars and Planes now hold Fuel: refuel from inside, beside them, or from the E menu.\n\n**Building**\n- The Demolish tool now clears the map's own trees and rocks, so they're no longer in the way of building.\n\n**Fixes**\n- Felled trees no longer reappear after you walk away.\n- The Super Flight trail is no longer hidden under the floor.\n- The Terminal no longer shows as eight terminals in a row while you're placing it.",
+  "version": "v0.9.9.4",
+  "notes": "## What's new\n\n**New: High-speed melee**\n- When two very powerful fighters (over 1,050,000 Battle Power) trade blows one-on-one, they can break into a high-speed clash: they vanish in a blur of afterimages and race across the area for a few seconds, still fighting, before reappearing.\n- Anyone weaker than half of either fighter's power can't follow them: they only see the shockwaves and hear the impacts. Stronger onlookers see the whole fight.\n- It deals no extra damage: only the fighters' own blows count. A third person joining in breaks it up.\n\n**Building**\n- Signs, Lamps and Terminals can now be hung on walls, your own or the map's. Face a wall and build. They come down if the wall does.\n\n**Fixes**\n- Groups of torches and lamps no longer stack into a blinding glare: nearby lights now share their brightness.",
   "downloads": {
     "windows": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-      "size": 67648474
+      "size": 67661202
     },
     "linux": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-      "size": 58062932
+      "size": 58075660
     }
   },
   "servers": {
     "windows": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-      "size": 64582853
+      "size": 64594544
     },
     "linux": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-      "size": 54913201
+      "size": 54924892
     }
   }
 }

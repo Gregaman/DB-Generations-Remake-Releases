@@ -1,3 +1,16 @@
+# v0.9.9.4
+
+**New: High-speed melee**
+- When two very powerful fighters (over 1,050,000 Battle Power) trade blows one-on-one, they can break into a high-speed clash: they vanish in a blur of afterimages and race across the area for a few seconds, still fighting, before reappearing.
+- Anyone weaker than half of either fighter's power can't follow them: they only see the shockwaves and hear the impacts. Stronger onlookers see the whole fight.
+- It deals no extra damage: only the fighters' own blows count. A third person joining in breaks it up.
+
+**Building**
+- Signs, Lamps and Terminals can now be hung on walls, your own or the map's. Face a wall and build. They come down if the wall does.
+
+**Fixes**
+- Groups of torches and lamps no longer stack into a blinding glare: nearby lights now share their brightness.
+
 # v0.9.9.3
 
 **New: Signs and Terminals**
