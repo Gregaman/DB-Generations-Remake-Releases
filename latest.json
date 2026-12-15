@@ -1,24 +1,24 @@
 {
-  "version": "v0.9.9.2",
-  "notes": "## What's new\n\n**New: Rested bonus**\n- Been away a while? After at least a day logged out, you bank rested time: 2 hours for every day you were gone, up to 14 hours.\n- While it lasts, training, meditating and studying gain 25% more. It only runs down while you're doing one of those, so you can take your time getting back into things.\n- You're told how much you have when you log in, and when it runs out. Server admins can adjust all of it in the server settings.\n\n**Fixes**\n- Hover Cars and Planes now move properly when you drive or fly them.\n- Parked Hover Cars, Planes and Space Pods are now solid: walk around them or fly over them. A Plane in flight or a Pod that's taken off can be passed under.",
+  "version": "v0.9.9.3",
+  "notes": "## What's new\n\n**New: Signs and Terminals**\n- **Signs** can now be built (Furniture, 1 stone). Press E in front of one to read it; if you built it, you can write on it.\n- The boards outside the Tournament Grounds can be read too (the Tournament itself isn't open yet).\n- **Terminals** now hold entries: press E to see a list of them and pick one to read. Whoever built the terminal can add, edit and delete entries, and can let anyone post (visitors can only change their own).\n\n**New: Light at night**\n- Torches on the map and built Lamps now light up their surroundings after dark, so you can keep your home lit.\n\n**Vehicles**\n- Hover Cars and Planes now have a top speed set by their builder's Intelligence and any extra materials put in when they're made.\n- At the wheel, G speeds up and H slows down. Hold Shift to boost to double speed, which burns Fuel.\n- Cars and Planes now hold Fuel: refuel from inside, beside them, or from the E menu.\n\n**Building**\n- The Demolish tool now clears the map's own trees and rocks, so they're no longer in the way of building.\n\n**Fixes**\n- Felled trees no longer reappear after you walk away.\n- The Super Flight trail is no longer hidden under the floor.\n- The Terminal no longer shows as eight terminals in a row while you're placing it.",
   "downloads": {
     "windows": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-      "size": 67629647
+      "size": 67648474
     },
     "linux": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-      "size": 58044105
+      "size": 58062932
     }
   },
   "servers": {
     "windows": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-      "size": 64563479
+      "size": 64582853
     },
     "linux": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-      "size": 54893827
+      "size": 54913201
     }
   }
 }

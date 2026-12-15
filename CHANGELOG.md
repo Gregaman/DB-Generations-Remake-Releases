@@ -1,3 +1,26 @@
+# v0.9.9.3
+
+**New: Signs and Terminals**
+- **Signs** can now be built (Furniture, 1 stone). Press E in front of one to read it; if you built it, you can write on it.
+- The boards outside the Tournament Grounds can be read too (the Tournament itself isn't open yet).
+- **Terminals** now hold entries: press E to see a list of them and pick one to read. Whoever built the terminal can add, edit and delete entries, and can let anyone post (visitors can only change their own).
+
+**New: Light at night**
+- Torches on the map and built Lamps now light up their surroundings after dark, so you can keep your home lit.
+
+**Vehicles**
+- Hover Cars and Planes now have a top speed set by their builder's Intelligence and any extra materials put in when they're made.
+- At the wheel, G speeds up and H slows down. Hold Shift to boost to double speed, which burns Fuel.
+- Cars and Planes now hold Fuel: refuel from inside, beside them, or from the E menu.
+
+**Building**
+- The Demolish tool now clears the map's own trees and rocks, so they're no longer in the way of building.
+
+**Fixes**
+- Felled trees no longer reappear after you walk away.
+- The Super Flight trail is no longer hidden under the floor.
+- The Terminal no longer shows as eight terminals in a row while you're placing it.
+
 # v0.9.9.2
 
 **New: Rested bonus**
