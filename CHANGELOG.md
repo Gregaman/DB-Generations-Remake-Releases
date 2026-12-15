@@ -1,3 +1,25 @@
+# v0.9.9.5
+
+**Player-owned planets**
+- Planet boundaries now match the ground exactly: you can no longer end up "on" a neighbouring planet by walking to the edge of your own.
+- A planet can only be taken over by someone who actually fought its defences: walking onto one that has none left (one that was just conquered, say) no longer takes it.
+- Only the owner can manage a planet. Owners can now let a friend manage it too (upgrades and its name; never selling it or choosing who's welcome), from "Friends and managers" at the Planet Hub.
+- Prospectors, locators and radars only pick up things on the planet you're standing on.
+
+**Vehicles and gadgets**
+- Pod Controllers now say what they're set to, and can be set to Hover Cars and Planes too. A car or plane comes to you only on the planet it's on.
+- Each Locator now keeps its own setting, shown in its name, so you can carry several tuned to different things.
+- Planes can't take off from under a roof or fly over one, and Hover Cars can only go under roofs through doorways.
+- Ships and pods no longer get stuck after landing when their pilot is tired or slowed.
+
+**Building**
+- A capsule now asks what to pack: the things beside you, or your house, as separate choices. No more packing your house by accident when you meant a Rejuvenation Tank.
+- Closed built doors can't be seen through any more.
+
+**Fixes**
+- Cybernetic limbs no longer change the colour of the clothes over them, and parts covered with Artificial Skin no longer look cybernetic at all.
+- Fixed errors that could pile up after logging out and back in.
+
 # v0.9.9.4
 
 **New: High-speed melee**
