@@ -1,3 +1,15 @@
+# v0.9.9.6.1
+
+**Auras**
+- New, bigger auras that flicker the way the original's did. Your own aura colour still applies.
+- Kaioken now burns in a crimson aura, Super Saiyan in a pale gold one, and False Super Saiyan in a slightly more orange gold.
+- Auras grow with your body, so an Oozaru or a Giant Form is wrapped in one its own size.
+- At night, an aura lights up the ground around you in its own colour.
+
+**Techniques and traits**
+- Fission is now for Namekians only. Anyone else who had learned it gets a free technique of the same Move Level in its place, at the same mastery.
+- Efficiency now actually saves materials: costs round to the nearest ore instead of always up, so even one rank makes a difference (10 ore becomes 9). It now also cuts the cost of upgrading cybernetic components.
+
 # v0.9.9.6
 
 **New: Cybernetics Computer**
