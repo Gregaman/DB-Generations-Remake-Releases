@@ -1,3 +1,30 @@
+# v0.9.9.6
+
+**New: Cybernetics Computer**
+- Build a Cybernetics Computer (Cyborg Knowledge, 100 Intelligence) and place it to diagnose, fit, upgrade, remove and repair cybernetics, replace limbs and apply Artificial Skin.
+- The technician and the patient both stand next to it. The patient has to agree first and can disconnect at any time. Stepping away, being knocked out or the computer being destroyed ends the connection.
+- Only the technician sees the patient's cybernetics, nothing else about them. You can work on yourself with Self Cyborgification.
+
+**Cybernetic progression**
+- Components now have a quality, set by the builder's Intelligence when they're made, and can be upgraded at the computer (Mk 1–5) with more Intelligence and ore. They keep their quality when traded or removed.
+- New components: Energy Amplifier, Energy Dampener, Targeting Processor, Predictive Processor, Self-Repair System and Energy Recycler. The old ones are renamed Artificial Musculature, Reinforced Plating and Reflex Processor (the Power Core keeps its name).
+- The three-implant limit is gone: fit one of each kind.
+- Components now raise a stat to a guaranteed minimum instead of multiplying it. Your trained stats are never changed, and whichever is higher counts.
+- A Power Core gives +25% maximum Energy (more when upgraded) and, with the other components, gives cyborgs and androids an artificial Battle Power. A well-equipped cyborg can now hold its own against a fighter who's spent the same time training.
+- Existing implants carry over as entry-quality components. Characters with low stats will find them stronger than before; heavily trained characters lose the old flat 20% bonus.
+
+**Gadgets**
+- New: the Remote Control. Pair it with your own gravity machines, cars, planes, pods and ships to work them from anywhere on the same planet. Your body stands still (and can be hit) while you do.
+- Scroll on a Locator or Prospector's radar to zoom in and out. Zoomed in close, it shows a grid and marks exact tiles.
+
+**Visuals**
+- Oozaru has a new, larger sprite.
+
+**Fixes**
+- You can no longer fly over, or step onto, a wall with a roof on it.
+- Fixed formatting codes showing in some descriptions and messages.
+- Logging out as an Oozaru and back in after the moon has gone no longer leaves you unable to move.
+
 # v0.9.9.5
 
 **Player-owned planets**

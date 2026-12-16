@@ -1,24 +1,24 @@
 {
-  "version": "v0.9.9.5",
-  "notes": "## What's new\n\n**Player-owned planets**\n- Planet boundaries now match the ground exactly: you can no longer end up \"on\" a neighbouring planet by walking to the edge of your own.\n- A planet can only be taken over by someone who actually fought its defences: walking onto one that has none left (one that was just conquered, say) no longer takes it.\n- Only the owner can manage a planet. Owners can now let a friend manage it too (upgrades and its name; never selling it or choosing who's welcome), from \"Friends and managers\" at the Planet Hub.\n- Prospectors, locators and radars only pick up things on the planet you're standing on.\n\n**Vehicles and gadgets**\n- Pod Controllers now say what they're set to, and can be set to Hover Cars and Planes too. A car or plane comes to you only on the planet it's on.\n- Each Locator now keeps its own setting, shown in its name, so you can carry several tuned to different things.\n- Planes can't take off from under a roof or fly over one, and Hover Cars can only go under roofs through doorways.\n- Ships and pods no longer get stuck after landing when their pilot is tired or slowed.\n\n**Building**\n- A capsule now asks what to pack: the things beside you, or your house, as separate choices. No more packing your house by accident when you meant a Rejuvenation Tank.\n- Closed built doors can't be seen through any more.\n\n**Fixes**\n- Cybernetic limbs no longer change the colour of the clothes over them, and parts covered with Artificial Skin no longer look cybernetic at all.\n- Fixed errors that could pile up after logging out and back in.",
+  "version": "v0.9.9.6",
+  "notes": "## What's new\n\n**New: Cybernetics Computer**\n- Build a Cybernetics Computer (Cyborg Knowledge, 100 Intelligence) and place it to diagnose, fit, upgrade, remove and repair cybernetics, replace limbs and apply Artificial Skin.\n- The technician and the patient both stand next to it. The patient has to agree first and can disconnect at any time. Stepping away, being knocked out or the computer being destroyed ends the connection.\n- Only the technician sees the patient's cybernetics, nothing else about them. You can work on yourself with Self Cyborgification.\n\n**Cybernetic progression**\n- Components now have a quality, set by the builder's Intelligence when they're made, and can be upgraded at the computer (Mk 1–5) with more Intelligence and ore. They keep their quality when traded or removed.\n- New components: Energy Amplifier, Energy Dampener, Targeting Processor, Predictive Processor, Self-Repair System and Energy Recycler. The old ones are renamed Artificial Musculature, Reinforced Plating and Reflex Processor (the Power Core keeps its name).\n- The three-implant limit is gone: fit one of each kind.\n- Components now raise a stat to a guaranteed minimum instead of multiplying it. Your trained stats are never changed, and whichever is higher counts.\n- A Power Core gives +25% maximum Energy (more when upgraded) and, with the other components, gives cyborgs and androids an artificial Battle Power. A well-equipped cyborg can now hold its own against a fighter who's spent the same time training.\n- Existing implants carry over as entry-quality components. Characters with low stats will find them stronger than before; heavily trained characters lose the old flat 20% bonus.\n\n**Gadgets**\n- New: the Remote Control. Pair it with your own gravity machines, cars, planes, pods and ships to work them from anywhere on the same planet. Your body stands still (and can be hit) while you do.\n- Scroll on a Locator or Prospector's radar to zoom in and out. Zoomed in close, it shows a grid and marks exact tiles.\n\n**Visuals**\n- Oozaru has a new, larger sprite.\n\n**Fixes**\n- You can no longer fly over, or step onto, a wall with a roof on it.\n- Fixed formatting codes showing in some descriptions and messages.\n- Logging out as an Oozaru and back in after the moon has gone no longer leaves you unable to move.",
   "downloads": {
     "windows": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-      "size": 67670417
+      "size": 67748171
     },
     "linux": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-      "size": 58084875
+      "size": 58162629
     }
   },
   "servers": {
     "windows": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-      "size": 64603893
+      "size": 64631039
     },
     "linux": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-      "size": 54934241
+      "size": 54961387
     }
   }
 }
