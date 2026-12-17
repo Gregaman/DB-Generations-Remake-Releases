@@ -1,3 +1,30 @@
+# v0.9.9.6.2
+
+**Bodies, graves and coffins**
+- Bodies no longer vanish after 20 minutes. They decompose over time: about two hours lying out on Earth, faster on Namek and Vegeta, much slower on Icer and in Space.
+- Bury / dig up now lets you dig a hole, lay a body or lower a coffin into it, fill it in, and dig a grave back up. Buried bodies decay far more slowly. The old one-click burial is still there.
+- New: the Wooden Coffin (a primitive recipe made from Wood). Open and close it, lay a body inside, or bury it. A closed coffin slows decay, and a buried closed coffin slows it a great deal.
+- A capsule can now pack up a body, or a coffin with its body inside. While packed, the body doesn't decay at all.
+- Dragon Ball revival now needs the person's body. If it has decomposed or been blown apart, the dragon refuses, and the Dragon Balls aren't spent. Reviving someone removes their body from wherever it was kept.
+- Buried, coffined and packed bodies no longer get cleared away when a map has too many bodies lying around.
+
+**Wood**
+- Face one of the map's trees and press E to cut it down for 3-8 Wood. It grows back when the month turns, along with the ore.
+- Wooden floors, stairs, doors, beds, chairs, tables, shelves, crates, barrels and signs are now built from Wood.
+
+**Cybernetics**
+- Cybernetic implants (Power Core, Reflex Processor and the rest) now block Super Saiyan, False Super Saiyan and Oozaru. Cybernetic limbs don't.
+- The Cybernetics Computer now shows the right stat floors, to two decimal places (Speed floors used to show far too high).
+
+**Auras**
+- The short and tall auras are now two separate auras: the short one appears at 10,000 Battle Power, and the tall one at 100,000.
+- Auras are drawn over your character, like the original.
+- Fixed the aura sitting off to one side during Super Flight.
+
+**Fixes**
+- Gravity that's too heavy for you can now knock you out once it wears your health down.
+- Body Expand can now fail, and using it builds mastery.
+
 # v0.9.9.6.1
 
 **Auras**

@@ -1,24 +1,24 @@
 {
-  "version": "v0.9.9.6.1",
-  "notes": "## What's new\n\n**Auras**\n- New, bigger auras that flicker the way the original's did. Your own aura colour still applies.\n- Kaioken now burns in a crimson aura, Super Saiyan in a pale gold one, and False Super Saiyan in a slightly more orange gold.\n- Auras grow with your body, so an Oozaru or a Giant Form is wrapped in one its own size.\n- At night, an aura lights up the ground around you in its own colour.\n\n**Techniques and traits**\n- Fission is now for Namekians only. Anyone else who had learned it gets a free technique of the same Move Level in its place, at the same mastery.\n- Efficiency now actually saves materials: costs round to the nearest ore instead of always up, so even one rank makes a difference (10 ore becomes 9). It now also cuts the cost of upgrading cybernetic components.",
+  "version": "v0.9.9.6.2",
+  "notes": "## What's new\n\n**Bodies, graves and coffins**\n- Bodies no longer vanish after 20 minutes. They decompose over time: about two hours lying out on Earth, faster on Namek and Vegeta, much slower on Icer and in Space.\n- Bury / dig up now lets you dig a hole, lay a body or lower a coffin into it, fill it in, and dig a grave back up. Buried bodies decay far more slowly. The old one-click burial is still there.\n- New: the Wooden Coffin (a primitive recipe made from Wood). Open and close it, lay a body inside, or bury it. A closed coffin slows decay, and a buried closed coffin slows it a great deal.\n- A capsule can now pack up a body, or a coffin with its body inside. While packed, the body doesn't decay at all.\n- Dragon Ball revival now needs the person's body. If it has decomposed or been blown apart, the dragon refuses, and the Dragon Balls aren't spent. Reviving someone removes their body from wherever it was kept.\n- Buried, coffined and packed bodies no longer get cleared away when a map has too many bodies lying around.\n\n**Wood**\n- Face one of the map's trees and press E to cut it down for 3-8 Wood. It grows back when the month turns, along with the ore.\n- Wooden floors, stairs, doors, beds, chairs, tables, shelves, crates, barrels and signs are now built from Wood.\n\n**Cybernetics**\n- Cybernetic implants (Power Core, Reflex Processor and the rest) now block Super Saiyan, False Super Saiyan and Oozaru. Cybernetic limbs don't.\n- The Cybernetics Computer now shows the right stat floors, to two decimal places (Speed floors used to show far too high).\n\n**Auras**\n- The short and tall auras are now two separate auras: the short one appears at 10,000 Battle Power, and the tall one at 100,000.\n- Auras are drawn over your character, like the original.\n- Fixed the aura sitting off to one side during Super Flight.\n\n**Fixes**\n- Gravity that's too heavy for you can now knock you out once it wears your health down.\n- Body Expand can now fail, and using it builds mastery.",
   "downloads": {
     "windows": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-      "size": 67779272
+      "size": 67805535
     },
     "linux": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-      "size": 58193730
+      "size": 58219993
     }
   },
   "servers": {
     "windows": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-      "size": 64631101
+      "size": 64656847
     },
     "linux": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-      "size": 54961449
+      "size": 54987195
     }
   }
 }
