@@ -1,24 +1,24 @@
 {
-  "version": "v0.9.9.6.2",
-  "notes": "## What's new\n\n**Bodies, graves and coffins**\n- Bodies no longer vanish after 20 minutes. They decompose over time: about two hours lying out on Earth, faster on Namek and Vegeta, much slower on Icer and in Space.\n- Bury / dig up now lets you dig a hole, lay a body or lower a coffin into it, fill it in, and dig a grave back up. Buried bodies decay far more slowly. The old one-click burial is still there.\n- New: the Wooden Coffin (a primitive recipe made from Wood). Open and close it, lay a body inside, or bury it. A closed coffin slows decay, and a buried closed coffin slows it a great deal.\n- A capsule can now pack up a body, or a coffin with its body inside. While packed, the body doesn't decay at all.\n- Dragon Ball revival now needs the person's body. If it has decomposed or been blown apart, the dragon refuses, and the Dragon Balls aren't spent. Reviving someone removes their body from wherever it was kept.\n- Buried, coffined and packed bodies no longer get cleared away when a map has too many bodies lying around.\n\n**Wood**\n- Face one of the map's trees and press E to cut it down for 3-8 Wood. It grows back when the month turns, along with the ore.\n- Wooden floors, stairs, doors, beds, chairs, tables, shelves, crates, barrels and signs are now built from Wood.\n\n**Cybernetics**\n- Cybernetic implants (Power Core, Reflex Processor and the rest) now block Super Saiyan, False Super Saiyan and Oozaru. Cybernetic limbs don't.\n- The Cybernetics Computer now shows the right stat floors, to two decimal places (Speed floors used to show far too high).\n\n**Auras**\n- The short and tall auras are now two separate auras: the short one appears at 10,000 Battle Power, and the tall one at 100,000.\n- Auras are drawn over your character, like the original.\n- Fixed the aura sitting off to one side during Super Flight.\n\n**Fixes**\n- Gravity that's too heavy for you can now knock you out once it wears your health down.\n- Body Expand can now fail, and using it builds mastery.",
+  "version": "v0.9.9.6.3",
+  "notes": "## What's new\n\n**Player shops**\n- New: the Shop Stand (Furniture in the build menu; Wood and Copper). Put things from your bag up for sale at whatever price you like, change prices, or take them back. Anyone else can face it and press E to buy.\n- Your earnings wait in the stand until you collect them. It shows SOLD OUT when empty, and if it's taken down or smashed, everything on it (and your earnings) comes back to you.\n- Empty capsules and capsules holding heavy technology can be sold, and so can Senzu Beans. Dragon Balls, Potara Earrings, Yemma's Fruit, the Fruit of Might and a few other rare items can't.\n\n**Wood**\n- Chopping a tree now works like digging: face it and press E, and you'll get a piece of Wood every so often (tools and Speed help) until the tree runs out and comes down. Trees hold 10-20 Wood.\n- Clearing a tree with Demolish no longer gives Wood.\n- The Wood icon no longer has a grey background.\n\n**Fixes**\n- Fixed a crash when the month changed and felled trees grew back.\n- Meditating, sleeping and training no longer shake the ground as your power climbs back. Powering up and transforming still do.",
   "downloads": {
     "windows": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-      "size": 67805535
+      "size": 67819167
     },
     "linux": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-      "size": 58219993
+      "size": 58233625
     }
   },
   "servers": {
     "windows": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-      "size": 64656847
+      "size": 64670389
     },
     "linux": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-      "size": 54987195
+      "size": 55000737
     }
   }
 }

@@ -1,3 +1,19 @@
+# v0.9.9.6.3
+
+**Player shops**
+- New: the Shop Stand (Furniture in the build menu; Wood and Copper). Put things from your bag up for sale at whatever price you like, change prices, or take them back. Anyone else can face it and press E to buy.
+- Your earnings wait in the stand until you collect them. It shows SOLD OUT when empty, and if it's taken down or smashed, everything on it (and your earnings) comes back to you.
+- Empty capsules and capsules holding heavy technology can be sold, and so can Senzu Beans. Dragon Balls, Potara Earrings, Yemma's Fruit, the Fruit of Might and a few other rare items can't.
+
+**Wood**
+- Chopping a tree now works like digging: face it and press E, and you'll get a piece of Wood every so often (tools and Speed help) until the tree runs out and comes down. Trees hold 10-20 Wood.
+- Clearing a tree with Demolish no longer gives Wood.
+- The Wood icon no longer has a grey background.
+
+**Fixes**
+- Fixed a crash when the month changed and felled trees grew back.
+- Meditating, sleeping and training no longer shake the ground as your power climbs back. Powering up and transforming still do.
+
 # v0.9.9.6.2
 
 **Bodies, graves and coffins**
