@@ -1,24 +1,24 @@
 {
-  "version": "v0.9.9.6.3",
-  "notes": "## What's new\n\n**Player shops**\n- New: the Shop Stand (Furniture in the build menu; Wood and Copper). Put things from your bag up for sale at whatever price you like, change prices, or take them back. Anyone else can face it and press E to buy.\n- Your earnings wait in the stand until you collect them. It shows SOLD OUT when empty, and if it's taken down or smashed, everything on it (and your earnings) comes back to you.\n- Empty capsules and capsules holding heavy technology can be sold, and so can Senzu Beans. Dragon Balls, Potara Earrings, Yemma's Fruit, the Fruit of Might and a few other rare items can't.\n\n**Wood**\n- Chopping a tree now works like digging: face it and press E, and you'll get a piece of Wood every so often (tools and Speed help) until the tree runs out and comes down. Trees hold 10-20 Wood.\n- Clearing a tree with Demolish no longer gives Wood.\n- The Wood icon no longer has a grey background.\n\n**Fixes**\n- Fixed a crash when the month changed and felled trees grew back.\n- Meditating, sleeping and training no longer shake the ground as your power climbs back. Powering up and transforming still do.",
+  "version": "v0.9.9.6.4",
+  "notes": "## What's new\n\n**Saiyans**\n- Low-Class and Normal Saiyans now need twice as much Battle Power before Super Saiyan comes into its full power (Low-Class: 200,000-300,000; Normal: 500,000-600,000). Existing characters' thresholds have been doubled to match. Elite is unchanged.",
   "downloads": {
     "windows": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Windows.zip",
-      "size": 67819167
+      "size": 67819422
     },
     "linux": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Playtest_Linux.zip",
-      "size": 58233625
+      "size": 58233880
     }
   },
   "servers": {
     "windows": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Windows.zip",
-      "size": 64670389
+      "size": 64670654
     },
     "linux": {
       "url": "https://raw.githubusercontent.com/Gregaman/DB-Generations-Remake-Releases/main/builds/DBGenerations_Server_Linux.zip",
-      "size": 55000737
+      "size": 55001002
     }
   }
 }

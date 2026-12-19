@@ -1,3 +1,8 @@
+# v0.9.9.6.4
+
+**Saiyans**
+- Low-Class and Normal Saiyans now need twice as much Battle Power before Super Saiyan comes into its full power (Low-Class: 200,000-300,000; Normal: 500,000-600,000). Existing characters' thresholds have been doubled to match. Elite is unchanged.
+
 # v0.9.9.6.3
 
 **Player shops**
